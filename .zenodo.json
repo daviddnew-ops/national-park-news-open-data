@@ -1,0 +1,30 @@
+{
+  "upload_type": "dataset",
+  "title": "The National Park News open data",
+  "creators": [
+    {
+      "name": "The National Park News"
+    }
+  ],
+  "description": "<p>Data about U.S. national parks collected and published by The National Park News: road opening history, campsite booking lead times and sell-outs, where campers come from, park closures, reservation rules and published permit-lottery odds.</p><p>Each file is a copy of a CSV published at <a href=\"https://thenationalparknews.com/data/\">thenationalparknews.com/data/</a>, where the newest version, the method and the official sources for each file are listed. data/manifest.json gives each file's row count, columns and SHA-256 checksum.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "national parks",
+    "National Park Service",
+    "camping",
+    "reservations",
+    "Recreation.gov",
+    "permits",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://thenationalparknews.com/data/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    }
+  ],
+  "version": "2026.12.18",
+  "publication_date": "2026-12-18"
+}

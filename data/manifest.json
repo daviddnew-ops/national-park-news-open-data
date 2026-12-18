@@ -1,0 +1,1969 @@
+{
+  "name": "The National Park News open data",
+  "generated": "2026-12-18",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "catalog": "https://thenationalparknews.com/data/",
+  "files": [
+    {
+      "file": "accessible-national-parks/parks.csv",
+      "title": "Accessible national parks index",
+      "description": "One row per national park: Trail Finder trails listed wheelchair or stroller accessible or with a paved or boardwalk surface, accessible campsites on Recreation.gov, visitor centers the NPS tags wheelchair accessible, and any NPS statement that the park shuttle is accessible.",
+      "source": [
+        {
+          "label": "NPS API (visitor centers, places, things to do, campgrounds)",
+          "url": "https://www.nps.gov/subjects/developer/api-documentation.htm"
+        },
+        {
+          "label": "Recreation.gov campsites",
+          "url": "https://www.recreation.gov/"
+        }
+      ],
+      "study": "accessible-national-parks",
+      "study_title": "How Accessible Is Each National Park, Really?",
+      "source_page": "https://thenationalparknews.com/data/accessible-national-parks/",
+      "url": "https://thenationalparknews.com/data/accessible-national-parks/parks.csv",
+      "rows": 64,
+      "columns": [
+        "park_slug",
+        "park",
+        "trails_in_trail_finder",
+        "trails_wheelchair_listed",
+        "trails_stroller_listed",
+        "trails_paved_or_boardwalk",
+        "trails_documented",
+        "recgov_campgrounds_with_sites",
+        "recgov_campsites",
+        "recgov_accessible_campsites",
+        "visitor_centers",
+        "visitor_centers_tagged_wheelchair_accessible",
+        "accessible_shuttle_statement",
+        "shuttle_source_url",
+        "nps_accessibility_page",
+        "access_pass_url",
+        "index_url"
+      ],
+      "bytes": 18895,
+      "sha256": "3b0099d46ae02920aba064b8a5a9737e3ab2a18740231fee9e1a03f293129b90"
+    },
+    {
+      "file": "booking-odds/booking-odds.csv",
+      "title": "Campsite reopenings by campground",
+      "description": "Daily checks of booked campsite nights that came open again, with reopen counts by days before arrival.",
+      "source": [
+        {
+          "label": "Recreation.gov campsite availability, checked daily",
+          "url": "https://www.recreation.gov/"
+        }
+      ],
+      "study": "booking-odds",
+      "study_title": "When Did National Park Campsites Reopen?",
+      "source_page": "https://thenationalparknews.com/camping/booking-odds/",
+      "url": "https://thenationalparknews.com/data/booking-odds.csv",
+      "rows": 207,
+      "columns": [
+        "row_type",
+        "facility_id",
+        "campground",
+        "park",
+        "park_slug",
+        "page_url",
+        "site_count",
+        "first_date",
+        "last_date",
+        "reopen_first_date",
+        "reopen_last_date",
+        "daily_checks",
+        "full_booked_checks",
+        "booked_site_nights_compared",
+        "reopens_seen",
+        "reopen_rate_pct",
+        "bookable_nights_checked",
+        "full_nights_checked",
+        "full_night_rate_pct",
+        "lead_time_median_days",
+        "top_reopen_window",
+        "reopens_0_7_days",
+        "share_0_7_pct",
+        "reopens_8_14_days",
+        "share_8_14_pct",
+        "reopens_15_30_days",
+        "share_15_30_pct",
+        "reopens_31_60_days",
+        "share_31_60_pct",
+        "reopens_61_90_days",
+        "share_61_90_pct",
+        "reopens_91_plus_days",
+        "share_91_plus_pct",
+        "sellout_mornings_measured",
+        "sellout_count",
+        "sellout_median_min"
+      ],
+      "bytes": 49942,
+      "sha256": "b7a152fee04d733e028c2d24aab89d5661459cd02c2122936f6a223f627798ef"
+    },
+    {
+      "file": "campground-booking-lead-times/campground-booking-lead-times.csv",
+      "title": "Campground booking lead times",
+      "description": "Median, 25th, 75th and 90th percentile days from booking to arrival for each NPS campground and federal fiscal year.",
+      "source": [
+        {
+          "label": "Recreation.gov RIDB reservation archives",
+          "url": "https://ridb.recreation.gov/download"
+        }
+      ],
+      "study": "campground-booking-lead-times",
+      "study_title": "How Far Ahead Do People Book National Park Campgrounds?",
+      "source_page": "https://thenationalparknews.com/data/campground-booking-lead-times/",
+      "url": "https://thenationalparknews.com/data/campground-booking-lead-times.csv",
+      "rows": 1123,
+      "columns": [
+        "facility_id",
+        "campground",
+        "park_slug",
+        "page",
+        "kind",
+        "fy",
+        "bookings",
+        "median_lead_days",
+        "p25",
+        "p75",
+        "p90",
+        "share_over_5_months",
+        "window_rule",
+        "share_on_window_open_day",
+        "share_first_hour_10am_et",
+        "median_nights",
+        "top_origin_state",
+        "top_origin_share",
+        "source"
+      ],
+      "bytes": 206258,
+      "sha256": "78802f01faac7c8c9bae1305de018c17c16b05a79c2f26763cb1584fa665b593"
+    },
+    {
+      "file": "campground-booking-lead-times/campgrounds.csv",
+      "title": "Booking lead times: campgrounds, permits and coverage",
+      "description": "The lead-time study split three ways: non-permit facilities, camping permits, and annual totals from national to download.",
+      "source": [
+        {
+          "label": "Recreation.gov RIDB reservation archives",
+          "url": "https://ridb.recreation.gov/download"
+        }
+      ],
+      "study": "campground-booking-lead-times",
+      "study_title": "How Far Ahead Do People Book National Park Campgrounds?",
+      "source_page": "https://thenationalparknews.com/data/campground-booking-lead-times/",
+      "url": "https://thenationalparknews.com/data/campground-booking-lead-times/campgrounds.csv",
+      "rows": 1086,
+      "columns": [
+        "facility_id",
+        "name",
+        "park_slug",
+        "kind",
+        "arrival_fy",
+        "bookings",
+        "p25_days",
+        "median_days",
+        "p75_days",
+        "p90_days",
+        "archive",
+        "study"
+      ],
+      "bytes": 221096,
+      "sha256": "5701ecc5f324b0528f8cc6963d00562d4ee88cffce933011c32b1087405c8c07"
+    },
+    {
+      "file": "campground-booking-lead-times/permits.csv",
+      "title": "Booking lead times: campgrounds, permits and coverage",
+      "description": "The lead-time study split three ways: non-permit facilities, camping permits, and annual totals from national to download.",
+      "source": [
+        {
+          "label": "Recreation.gov RIDB reservation archives",
+          "url": "https://ridb.recreation.gov/download"
+        }
+      ],
+      "study": "campground-booking-lead-times",
+      "study_title": "How Far Ahead Do People Book National Park Campgrounds?",
+      "source_page": "https://thenationalparknews.com/data/campground-booking-lead-times/",
+      "url": "https://thenationalparknews.com/data/campground-booking-lead-times/permits.csv",
+      "rows": 37,
+      "columns": [
+        "facility_id",
+        "name",
+        "park_slug",
+        "kind",
+        "arrival_fy",
+        "bookings",
+        "p25_days",
+        "median_days",
+        "p75_days",
+        "p90_days",
+        "archive",
+        "study"
+      ],
+      "bytes": 8156,
+      "sha256": "f84476bd0d822efcdfa011478eb05748d8f320d48e26d9630e640a2b3cc1ded4"
+    },
+    {
+      "file": "campground-booking-lead-times/coverage.csv",
+      "title": "Booking lead times: campgrounds, permits and coverage",
+      "description": "The lead-time study split three ways: non-permit facilities, camping permits, and annual totals from national to download.",
+      "source": [
+        {
+          "label": "Recreation.gov RIDB reservation archives",
+          "url": "https://ridb.recreation.gov/download"
+        }
+      ],
+      "study": "campground-booking-lead-times",
+      "study_title": "How Far Ahead Do People Book National Park Campgrounds?",
+      "source_page": "https://thenationalparknews.com/data/campground-booking-lead-times/",
+      "url": "https://thenationalparknews.com/data/campground-booking-lead-times/coverage.csv",
+      "rows": 4,
+      "columns": [
+        "arrival_fy",
+        "kept",
+        "below_facility_minimum",
+        "small_facility_years",
+        "in_download",
+        "of_which_permits"
+      ],
+      "bytes": 299,
+      "sha256": "ad10e5cffe2ab7459643aad3da3d15205a0b7d9ab88ae807f70a5cffe5c3d314"
+    },
+    {
+      "file": "car-free/car-free-scores.csv",
+      "title": "Car-free access scores",
+      "description": "A score for each national park on how well you can reach and get around it without a car, with the documented routes behind it.",
+      "source": [
+        {
+          "label": "Transit operator and NPS pages, linked in each row",
+          "url": null
+        }
+      ],
+      "study": "car-free",
+      "study_title": "National parks without a car",
+      "source_page": "https://thenationalparknews.com/national-parks-without-a-car/",
+      "url": "https://thenationalparknews.com/data/car-free-scores.csv",
+      "rows": 64,
+      "columns": [
+        "park",
+        "score",
+        "rail_points",
+        "bus_points",
+        "transit_points",
+        "airport_points",
+        "year_round_points",
+        "raw_points",
+        "adjusted_before_rounding",
+        "route_documented",
+        "in_park_transit",
+        "seasonal",
+        "route_checked",
+        "connections_checked",
+        "method_version",
+        "method",
+        "operator_links",
+        "return_timetable"
+      ],
+      "bytes": 19088,
+      "sha256": "a5a85203abfd20f5f67ba9e8c5ca27c046cc25bfddf79dfa4141dfa3f72a074b"
+    },
+    {
+      "file": "cell-signal/campground-cell-signal.csv",
+      "title": "Modeled cell coverage at national park campgrounds",
+      "description": "Modeled 4G and 5G outdoor coverage by carrier at each in-park campground, beside the park's own reception note.",
+      "source": [
+        {
+          "label": "FCC Broadband Data Collection",
+          "url": "https://broadbandmap.fcc.gov/data-download/nationwide-data"
+        }
+      ],
+      "study": "cell-signal",
+      "study_title": "Cell service in national park campgrounds",
+      "source_page": "https://thenationalparknews.com/camping/cell-signal/",
+      "url": "https://thenationalparknews.com/data/campground-cell-signal.csv",
+      "rows": 151,
+      "columns": [
+        "park",
+        "campground",
+        "att_model",
+        "verizon_model",
+        "tmobile_model",
+        "carriers_modeled",
+        "electric_sites",
+        "nps_reception_note",
+        "fcc_vintage",
+        "campground_records_as_of",
+        "sample",
+        "scope",
+        "source",
+        "guide",
+        "comparison"
+      ],
+      "bytes": 60902,
+      "sha256": "6c128f1e8bd424504a0d5112c59bb61d42a5b2bebe680c673c0a7bfbd3e1bb95"
+    },
+    {
+      "file": "cell-signal/campground-cell-signal-parks.csv",
+      "title": "Modeled cell coverage by national park",
+      "description": "One row per park: how many of its in-park campgrounds show modeled 4G or 5G from AT&T, Verizon or T-Mobile, and how many show none.",
+      "source": [
+        {
+          "label": "FCC Broadband Data Collection",
+          "url": "https://broadbandmap.fcc.gov/data-download/nationwide-data"
+        }
+      ],
+      "study": "cell-signal",
+      "study_title": "Cell service in national park campgrounds",
+      "source_page": "https://thenationalparknews.com/camping/cell-signal/",
+      "url": "https://thenationalparknews.com/data/campground-cell-signal-parks.csv",
+      "rows": 42,
+      "columns": [
+        "park",
+        "park_slug",
+        "campgrounds_checked",
+        "with_modeled_coverage",
+        "with_5g",
+        "with_4g_only",
+        "no_modeled_coverage",
+        "no_coverage_pct",
+        "att_4g_or_5g",
+        "verizon_4g_or_5g",
+        "tmobile_4g_or_5g",
+        "all_three_carriers",
+        "fcc_vintage",
+        "source",
+        "page",
+        "embed"
+      ],
+      "bytes": 12094,
+      "sha256": "ed582fa57a828a0a552d7b54dc26c8a6923a0571ec04aa69b9d9520a3a8c08d8"
+    },
+    {
+      "file": "closures-data/alerts-latest.csv",
+      "title": "Today's national park alerts and closures",
+      "description": "Every current alert for every national park, one row per alert, with whether it is a closure.",
+      "source": [
+        {
+          "label": "NPS alerts API",
+          "url": "https://developer.nps.gov/api/v1/alerts"
+        }
+      ],
+      "study": "closures-data",
+      "study_title": "National Park Closures Data: Free to Use, Embed and Cite",
+      "source_page": "https://thenationalparknews.com/alerts/data/",
+      "url": "https://thenationalparknews.com/data/alerts-latest.csv",
+      "rows": 187,
+      "columns": [
+        "park",
+        "park_code",
+        "status",
+        "is_closure",
+        "category",
+        "title",
+        "nps_url",
+        "as_of",
+        "park_slug",
+        "alert_id",
+        "checked_at",
+        "feed_state",
+        "row_type",
+        "notice_start",
+        "notice_end"
+      ],
+      "bytes": 51967,
+      "sha256": "dcd26afb5a1dfb9a4487fc280593fb68648349df135136bc4241b7c1b2f620fb"
+    },
+    {
+      "file": "crowd-calendar/parks.csv",
+      "title": "Crowd calendar: park months",
+      "description": "Crowd level for every national park and month from NPS monthly recreation visits: visits per day, an index where 100 is the park’s average day, and the month’s percentile among the park’s 12 months.",
+      "source": [
+        {
+          "label": "NPS IRMA Visitor Use Statistics",
+          "url": "https://irma.nps.gov/Stats/"
+        }
+      ],
+      "study": "crowd-calendar",
+      "study_title": "When national parks are most crowded: the 2027 crowd calendar",
+      "source_page": "https://thenationalparknews.com/data/crowd-calendar/",
+      "url": "https://thenationalparknews.com/data/crowd-calendar/parks.csv",
+      "rows": 768,
+      "columns": [
+        "park",
+        "slug",
+        "irma_unit",
+        "month",
+        "month_number",
+        "level",
+        "level_label",
+        "visits_per_day",
+        "index_vs_average_day",
+        "percentile_in_park_year",
+        "share_of_year_visits_pct",
+        "years_used",
+        "years_left_out",
+        "busiest_months",
+        "quietest_months",
+        "source"
+      ],
+      "bytes": 258225,
+      "sha256": "00b6f2a665695ce30f3845a300c0a63075931e07ace83d5f6cd20450788721cf"
+    },
+    {
+      "file": "crowd-calendar/trend.csv",
+      "title": "Crowd calendar: 10 years of monthly visits",
+      "description": "NPS recreation visits for every national park, by year and month, with each year’s total and the share that came in June, July and August.",
+      "source": [
+        {
+          "label": "NPS IRMA Visitor Use Statistics",
+          "url": "https://irma.nps.gov/Stats/"
+        }
+      ],
+      "study": "crowd-calendar",
+      "study_title": "When national parks are most crowded: the 2027 crowd calendar",
+      "source_page": "https://thenationalparknews.com/data/crowd-calendar/",
+      "url": "https://thenationalparknews.com/data/crowd-calendar/trend.csv",
+      "rows": 640,
+      "columns": [
+        "park",
+        "slug",
+        "irma_unit",
+        "year",
+        "recreation_visits",
+        "june_august_share_pct",
+        "jan",
+        "feb",
+        "mar",
+        "apr",
+        "may",
+        "jun",
+        "jul",
+        "aug",
+        "sep",
+        "oct",
+        "nov",
+        "dec",
+        "source"
+      ],
+      "bytes": 206436,
+      "sha256": "e507a484e5d8fd18f76b23abe121c113da32a3a7f10f8516b3f069f4aae9b549"
+    },
+    {
+      "file": "december-1-results/release-results-2026-12-01.csv",
+      "title": "December 1, 2026 campsite release results",
+      "description": "One row per campground that opened June 2027 dates on December 1, 2026: minutes to sell out and what was left.",
+      "source": [
+        {
+          "label": "Recreation.gov campsite availability, read by our release-day tracker",
+          "url": "https://www.recreation.gov/"
+        }
+      ],
+      "study": "december-1-results",
+      "study_title": "December 1 Campsite Release Results for Summer 2027",
+      "source_page": "https://thenationalparknews.com/camping/booking/december-1-2026-results/",
+      "url": "https://thenationalparknews.com/data/release-results-2026-12-01.csv",
+      "rows": 27,
+      "columns": [
+        "rank",
+        "campground",
+        "park",
+        "facility_id",
+        "nights_first",
+        "nights_last",
+        "released_site_nights",
+        "first_seen_open",
+        "minutes_to_50pct_booked",
+        "minutes_to_sell_out",
+        "open_at_last_check",
+        "open_pct",
+        "last_checked",
+        "june1_open",
+        "june1_released",
+        "june1_open_pct",
+        "recreation_url"
+      ],
+      "bytes": 4455,
+      "sha256": "537c12df46616c87ca1bc1f0819096bc5fcc67af8cf390f853e102153794cb26"
+    },
+    {
+      "file": "dog-index/dog-index.csv",
+      "title": "Dog rules index: all national parks",
+      "description": "Where dogs can go in each national park (trails, campgrounds, park lodging, beaches, shuttles, leash length, B.A.R.K. Ranger), read from the NPS pets pages, with the score, rank, NPS quote and source link for every value. \"Not published\" means the NPS text does not say.",
+      "source": [
+        {
+          "label": "National Park Service pets pages",
+          "url": "https://www.nps.gov/subjects/pets/index.htm"
+        }
+      ],
+      "study": "dog-index",
+      "study_title": "National Park Dog Rules Index",
+      "source_page": "https://thenationalparknews.com/dogs/",
+      "url": "https://thenationalparknews.com/data/dog-index.csv",
+      "rows": 64,
+      "columns": [
+        "rank",
+        "park",
+        "park_slug",
+        "score",
+        "max_score",
+        "in_park",
+        "trails",
+        "campgrounds",
+        "lodging",
+        "beaches",
+        "shuttles",
+        "leash",
+        "bark",
+        "notable_limits",
+        "in_park_quote",
+        "in_park_source_url",
+        "trails_quote",
+        "trails_source_url",
+        "campgrounds_quote",
+        "campgrounds_source_url",
+        "lodging_quote",
+        "lodging_source_url",
+        "beaches_quote",
+        "beaches_source_url",
+        "shuttles_quote",
+        "shuttles_source_url",
+        "leash_quote",
+        "leash_source_url",
+        "bark_quote",
+        "bark_source_url",
+        "notable_limits_quotes",
+        "verified",
+        "recheck_by",
+        "nps_pets_page"
+      ],
+      "bytes": 54553,
+      "sha256": "802cde250b057cadcaa90083c768263f68ea9b44858e3a04141b8528e6ba3328"
+    },
+    {
+      "file": "ev-charging/ev-charging-gaps.csv",
+      "title": "EV fast charging distances by park",
+      "description": "Road distance from each national park to the nearest public DC fast charger, overall and by connector.",
+      "source": [
+        {
+          "label": "U.S. DOE Alternative Fuels Data Center station records",
+          "url": "https://afdc.energy.gov/stations"
+        }
+      ],
+      "study": "ev-charging",
+      "study_title": "EV charging gaps for every national park",
+      "source_page": "https://thenationalparknews.com/ev-charging-national-parks/",
+      "url": "https://thenationalparknews.com/data/ev-charging-gaps.csv",
+      "rows": 64,
+      "columns": [
+        "park_slug",
+        "park_name",
+        "states",
+        "region",
+        "access",
+        "best_access_point",
+        "access_point_kind",
+        "nearest_any_mi",
+        "nearest_any_distance_kind",
+        "nearest_any_straight_mi",
+        "nearest_any_station",
+        "nearest_any_network",
+        "nearest_any_connectors",
+        "nearest_any_fast_ports",
+        "nearest_any_last_confirmed",
+        "nearest_any_url",
+        "nearest_nacs_mi",
+        "nearest_nacs_distance_kind",
+        "nearest_nacs_station",
+        "nearest_ccs_mi",
+        "nearest_ccs_distance_kind",
+        "nearest_ccs_station",
+        "nearest_4plus_ports_mi",
+        "nearest_4plus_ports_distance_kind",
+        "nearest_4plus_ports_station",
+        "at_park_count",
+        "at_park_note",
+        "null_reason",
+        "data_fetched_date"
+      ],
+      "bytes": 25055,
+      "sha256": "0a1a795536fe98eef892b35a5752c710891697e4e001f69088b71f51fb3c465c"
+    },
+    {
+      "file": "ev-charging/ev-entrances.csv",
+      "title": "EV fast charging by park entrance",
+      "description": "The nearest fast chargers to each park entrance or visitor center, by connector type.",
+      "source": [
+        {
+          "label": "U.S. DOE Alternative Fuels Data Center station records",
+          "url": "https://afdc.energy.gov/stations"
+        }
+      ],
+      "study": "ev-charging",
+      "study_title": "EV charging gaps for every national park",
+      "source_page": "https://thenationalparknews.com/ev-charging-national-parks/",
+      "url": "https://thenationalparknews.com/data/ev-entrances.csv",
+      "rows": 404,
+      "columns": [
+        "park",
+        "access_point",
+        "category",
+        "reason",
+        "snapshot",
+        "park_source",
+        "name",
+        "miles",
+        "kind",
+        "network",
+        "connectors",
+        "ports",
+        "confirmed",
+        "url",
+        "other_name",
+        "other_miles",
+        "other_kind",
+        "other_network",
+        "other_connectors",
+        "other_ports",
+        "other_confirmed",
+        "other_url"
+      ],
+      "bytes": 134502,
+      "sha256": "daaac9def1303e4db38f862f4b88ea36321d97fb203060c968f6ea5eae7ca49e"
+    },
+    {
+      "file": "fall-color/fall-color-peak-windows.csv",
+      "title": "Fall color peak windows by park",
+      "description": "One row per national park: the weeks when research-grade iNaturalist records annotated Colored Leaves usually peak, a check of the latest finished season against a window built only from earlier years, and how the window compares with the park’s own published fall color guidance where it has any. These windows are aggregates of iNaturalist records, which carry their observers’ own licences, some CC BY-NC.",
+      "source": [
+        {
+          "label": "iNaturalist research-grade observations annotated Colored Leaves",
+          "url": "https://www.inaturalist.org/"
+        },
+        {
+          "label": "National Park Service fall color pages",
+          "url": "https://www.nps.gov/"
+        }
+      ],
+      "study": "fall-color",
+      "study_title": "When Does Fall Color Peak? National Park Foliage Forecast",
+      "source_page": "https://thenationalparknews.com/fall-color/",
+      "url": "https://thenationalparknews.com/data/fall-color-peak-windows.csv",
+      "rows": 64,
+      "columns": [
+        "park_slug",
+        "park",
+        "states",
+        "status",
+        "status_note",
+        "window_start",
+        "window_end",
+        "window_start_doy",
+        "window_end_doy",
+        "peak_week",
+        "peak_doy",
+        "peak_month",
+        "window_weeks",
+        "year_peak_middle_half_start",
+        "year_peak_middle_half_end",
+        "years_used",
+        "years_count",
+        "colored_leaf_records",
+        "check_year",
+        "check_window_from",
+        "check_peak_week",
+        "check_inside_window",
+        "check_miss_days",
+        "nps_guidance_kind",
+        "nps_guidance_start",
+        "nps_guidance_end",
+        "peak_inside_nps_guidance",
+        "peak_gap_days_vs_nps",
+        "nps_source_url",
+        "as_of",
+        "inaturalist_url"
+      ],
+      "bytes": 18569,
+      "sha256": "c54bfc19e10382026c5e0a687ae5ee652ea29bd8f4876684e71f0176465e6319"
+    },
+    {
+      "file": "four-year-lead-times/four-year.csv",
+      "title": "Four-year booking lead times at the same campgrounds",
+      "description": "Bookings and median lead time each fiscal year at the campgrounds with enough bookings in every year.",
+      "source": [
+        {
+          "label": "Recreation.gov RIDB reservation archives",
+          "url": "https://ridb.recreation.gov/download"
+        }
+      ],
+      "study": "four-year-lead-times",
+      "study_title": "Are campers booking closer to arrival?",
+      "source_page": "https://thenationalparknews.com/data/campground-booking-lead-times/four-year/",
+      "url": "https://thenationalparknews.com/data/campground-booking-lead-times/four-year.csv",
+      "rows": 98,
+      "columns": [
+        "park_slug",
+        "facility",
+        "facility_id",
+        "bookings_FY22",
+        "bookings_FY23",
+        "bookings_FY24",
+        "bookings_FY25",
+        "median_days_FY22",
+        "median_days_FY23",
+        "median_days_FY24",
+        "median_days_FY25",
+        "change_days_25_minus_22",
+        "min_median",
+        "max_median",
+        "declined_each_year",
+        "NPS_ID_check",
+        "archive",
+        "methods",
+        "NPS_reference_date",
+        "park_source",
+        "inventory"
+      ],
+      "bytes": 37390,
+      "sha256": "c5c53a485371a42832d2d96c90d1c8caa0db2099cf66172788e3c6a1744c7dab"
+    },
+    {
+      "file": "gateway-regions/gateway-annual.csv",
+      "title": "Gateway visitor spending, 2024",
+      "description": "NPS estimates of visitor spending in the gateway regions around Arches, Glacier and Yosemite, with annual visits.",
+      "source": [
+        {
+          "label": "NPS 2024 Visitor Spending Effects report",
+          "url": "https://www.nps.gov/nature/customcf/nps_data_visualization/docs/NPS_2024_Visitor_Spending_Effects.pdf"
+        }
+      ],
+      "study": "gateway-regions",
+      "study_title": "What visitors spent around three national parks",
+      "source_page": "https://thenationalparknews.com/data/gateway-regions/",
+      "url": "https://thenationalparknews.com/data/gateway-annual.csv",
+      "rows": 3,
+      "columns": [
+        "park",
+        "unit",
+        "year",
+        "recreation_visits",
+        "gateway_spending_thousands_2024_USD",
+        "geography",
+        "source",
+        "checked"
+      ],
+      "bytes": 726,
+      "sha256": "977b45db6b8f5cb134db261ae1c889d91bb3ca5524caff0ae74078546ba757e5"
+    },
+    {
+      "file": "gateway-regions/gateway-months.csv",
+      "title": "Monthly visits at three gateway parks, 2024",
+      "description": "Recreation visits by month at Arches, Glacier and Yosemite, with each month's share of the year.",
+      "source": [
+        {
+          "label": "NPS Visitor Use Statistics (monthly recreation visits)",
+          "url": "https://irma.nps.gov/Stats/"
+        }
+      ],
+      "study": "gateway-regions",
+      "study_title": "What visitors spent around three national parks",
+      "source_page": "https://thenationalparknews.com/data/gateway-regions/",
+      "url": "https://thenationalparknews.com/data/gateway-months.csv",
+      "rows": 36,
+      "columns": [
+        "park",
+        "unit",
+        "year",
+        "month",
+        "recreation_visits",
+        "percent_of_annual_visits",
+        "source",
+        "checked"
+      ],
+      "bytes": 7732,
+      "sha256": "645e03796fb293f1f2ab79554d46788a66fcbb96c141a69106614e0037fd8823"
+    },
+    {
+      "file": "government-shutdown-playbook/government-shutdown-playbook.csv",
+      "title": "National parks in past government shutdowns",
+      "description": "One row per national park guide and federal funding lapse (2013, 2018, 2018-19, 2025): what happened at the park, who paid to keep services open, the official source, and recreation visits in the lapse month against the same month in the three years before. Unknown cells say Not documented.",
+      "source": [
+        {
+          "label": "NPS Statistical Abstract and park news releases",
+          "url": "https://irma.nps.gov/Stats/"
+        },
+        {
+          "label": "NPS contingency plan",
+          "url": "https://www.doi.gov/shutdown"
+        },
+        {
+          "label": "NPS visitor-use API",
+          "url": "https://irmaservices.nps.gov/v3/rest/stats/visitation"
+        }
+      ],
+      "study": "government-shutdown-playbook",
+      "study_title": "Government Shutdown Playbook: What Happens at Each National Park When Funding Lapses",
+      "source_page": "https://thenationalparknews.com/data/government-shutdown-playbook/",
+      "url": "https://thenationalparknews.com/data/government-shutdown-playbook.csv",
+      "rows": 256,
+      "columns": [
+        "park",
+        "park_code",
+        "slug",
+        "lapse",
+        "lapse_first_day",
+        "lapse_last_day",
+        "status",
+        "basis",
+        "what_happened",
+        "funded_by",
+        "source_url",
+        "source_type",
+        "official_url",
+        "verified",
+        "recheck_by",
+        "visits_month",
+        "visits",
+        "visits_baseline_avg",
+        "visits_change_pct"
+      ],
+      "bytes": 61970,
+      "sha256": "b1c4f92bab23e5700aa1decd67b9674531dc9bfdde07cf500644bb7a89e047f5"
+    },
+    {
+      "file": "hardest-permits/permits.csv",
+      "title": "Hardest permits: published success rates",
+      "description": "One row per permit lottery with an official published success rate, ranked lowest first, with the period, the agency source and the date we checked it. Rates come from different years and systems.",
+      "source": [
+        {
+          "label": "National Park Service lottery statistics",
+          "url": "https://www.nps.gov/grca/planyourvisit/noncommercial-riv-docs.htm"
+        },
+        {
+          "label": "Inyo National Forest (USDA Forest Service)",
+          "url": "https://www.fs.usda.gov/r05/inyo/wilderness/mount-whitney"
+        }
+      ],
+      "study": "hardest-permits",
+      "study_title": "The Hardest Permits in America: Published Lottery Odds",
+      "source_page": "https://thenationalparknews.com/data/hardest-permits/",
+      "url": "https://thenationalparknews.com/data/hardest-permits/permits.csv",
+      "rows": 5,
+      "columns": [
+        "rank",
+        "permit",
+        "agency",
+        "place",
+        "success_rate_pct",
+        "approximate",
+        "applications",
+        "awarded",
+        "basis",
+        "period",
+        "data_year",
+        "older_figure",
+        "source_url",
+        "verified",
+        "recheck_by",
+        "permit_page"
+      ],
+      "bytes": 2123,
+      "sha256": "45dd747a3325fd8c04ff76a3b6ad4bc61b6cca5029ded3edbe3084a7c6cd6d37"
+    },
+    {
+      "file": "hardest-permits/grand-canyon-river-lottery.csv",
+      "title": "Grand Canyon river lottery, year by year",
+      "description": "Applications and launch dates in the Grand Canyon noncommercial river trip main lottery for each launch year, as NPS publishes them, with launch dates per 100 applications.",
+      "source": [
+        {
+          "label": "NPS Grand Canyon River Permits Office lottery statistics",
+          "url": "https://www.nps.gov/grca/planyourvisit/noncommercial-riv-docs.htm"
+        }
+      ],
+      "study": "hardest-permits",
+      "study_title": "The Hardest Permits in America: Published Lottery Odds",
+      "source_page": "https://thenationalparknews.com/data/hardest-permits/",
+      "url": "https://thenationalparknews.com/data/hardest-permits/grand-canyon-river-lottery.csv",
+      "rows": 10,
+      "columns": [
+        "permit",
+        "launch_year",
+        "applications",
+        "launch_dates",
+        "launch_dates_per_100_applications",
+        "source_url"
+      ],
+      "bytes": 1544,
+      "sha256": "1a488398dd962b6b9bc99e9369c653e407a34cc89aeb9eb022cbeaa5963f0905"
+    },
+    {
+      "file": "national-park-deaths-per-visit/national-park-deaths-per-visit.csv",
+      "title": "Deaths per million visits, by national park",
+      "description": "One row per national park: deaths reported by the NPS and recreation visits in the NPS-validated years, unintentional deaths per million visits (the main rate) and all-cause deaths per million visits, each with an exact 95% range and a rate status, the main unintentional cause group, and the provisional later years.",
+      "source": [
+        {
+          "label": "NPS mortality data",
+          "url": "https://www.nps.gov/aboutus/mortality-data.htm"
+        },
+        {
+          "label": "NPS Visitor Use Statistics",
+          "url": "https://irma.nps.gov/Stats/"
+        }
+      ],
+      "study": "national-park-deaths-per-visit",
+      "study_title": "Deaths per Million Visits in National Parks, by Park, Cause and Month",
+      "source_page": "https://thenationalparknews.com/data/national-park-deaths-per-visit/",
+      "url": "https://thenationalparknews.com/data/national-park-deaths-per-visit.csv",
+      "rows": 63,
+      "columns": [
+        "park",
+        "slugs",
+        "irma_units",
+        "window",
+        "recreation_visits",
+        "unintentional_deaths",
+        "unintentional_deaths_per_million_visits",
+        "unintentional_range_low_95",
+        "unintentional_range_high_95",
+        "unintentional_rate_status",
+        "deaths",
+        "all_cause_deaths_per_million_visits",
+        "range_low_95",
+        "range_high_95",
+        "rate_status",
+        "top_cause_group",
+        "provisional_window",
+        "provisional_deaths",
+        "provisional_visits",
+        "provisional_deaths_per_million_visits"
+      ],
+      "bytes": 9194,
+      "sha256": "c4cbb56d75a7bbd8ff3bc6a55ef773aca8d8b660987c46442d9fb641e3e5e4c1"
+    },
+    {
+      "file": "national-park-deaths-per-visit/national-park-deaths-by-cause.csv",
+      "title": "National park deaths by cause group",
+      "description": "One row per national park and NPS cause-of-death group (as used in the NPS mortality dashboard) in the NPS-validated years, with the share of the park’s deaths and deaths per million visits. Suicide, homicide and other intentional deaths are one Intentional group. Cells under 10 deaths are left blank and marked “fewer than 10”, after the CDC WONDER suppression rule.",
+      "source": [
+        {
+          "label": "NPS mortality data",
+          "url": "https://www.nps.gov/aboutus/mortality-data.htm"
+        },
+        {
+          "label": "NPS Visitor Use Statistics",
+          "url": "https://irma.nps.gov/Stats/"
+        },
+        {
+          "label": "CDC WONDER suppression rule",
+          "url": "https://wonder.cdc.gov/wonder/help/ucd.html"
+        }
+      ],
+      "study": "national-park-deaths-per-visit",
+      "study_title": "Deaths per Million Visits in National Parks, by Park, Cause and Month",
+      "source_page": "https://thenationalparknews.com/data/national-park-deaths-per-visit/",
+      "url": "https://thenationalparknews.com/data/national-park-deaths-by-cause.csv",
+      "rows": 256,
+      "columns": [
+        "park",
+        "slugs",
+        "window",
+        "cause_group",
+        "deaths",
+        "share_of_park_deaths",
+        "deaths_per_million_visits",
+        "note"
+      ],
+      "bytes": 21365,
+      "sha256": "64fa7976418ca3bfb96fd2f3dccb7d27ba5898120a98312c0b4ed999e152db99"
+    },
+    {
+      "file": "national-park-heat-danger/national-park-heat-danger.csv",
+      "title": "Heat-danger months by national park",
+      "description": "One row per national park, NOAA normals station and month: the 1991–2020 normal daily high and whether it reaches 90°F, 100°F or 110°F, with the park’s NPS heat-safety page.",
+      "source": [
+        {
+          "label": "NOAA NCEI U.S. Climate Normals 1991–2020",
+          "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+        }
+      ],
+      "study": "national-park-heat-danger",
+      "study_title": "Heat-Danger Months at Every US National Park",
+      "source_page": "https://thenationalparknews.com/data/national-park-heat-danger/",
+      "url": "https://thenationalparknews.com/data/national-park-heat-danger.csv",
+      "rows": 792,
+      "columns": [
+        "park_slug",
+        "park",
+        "station_role",
+        "station_place",
+        "station_id",
+        "station_name",
+        "station_elevation_ft",
+        "km_from_park_point",
+        "month",
+        "month_name",
+        "normal_high_f",
+        "band_f",
+        "normals_period",
+        "nps_heat_page",
+        "ncei_url"
+      ],
+      "bytes": 301479,
+      "sha256": "ccdc86007e1cdd56b899fbacd2beb91dcb9c1f1b3fc2f5f7de866215fa8a3c8b"
+    },
+    {
+      "file": "national-park-smoke-season/parks.csv",
+      "title": "National park smoke-season history",
+      "description": "One row per national park and month: the average number of days, over the last 10 complete years, that the nearest EPA PM2.5 monitor within 50 km logged a daily AQI over 100 and over 150, with the monitor ID, name, location and distance.",
+      "source": [
+        {
+          "label": "EPA AirData daily PM2.5 files",
+          "url": "https://aqs.epa.gov/aqsweb/airdata/download_files.html"
+        },
+        {
+          "label": "EPA AQI breakpoints",
+          "url": "https://aqs.epa.gov/aqsweb/documents/codetables/aqi_breakpoints.html"
+        }
+      ],
+      "study": "national-park-smoke-season",
+      "study_title": "How smoky does each national park get? Smoke-season history by month",
+      "source_page": "https://thenationalparknews.com/data/national-park-smoke-season/",
+      "url": "https://thenationalparknews.com/data/national-park-smoke-season/parks.csv",
+      "rows": 768,
+      "columns": [
+        "park",
+        "park_code",
+        "month",
+        "avg_days_aqi_over_100",
+        "avg_days_aqi_over_150",
+        "complete_years",
+        "first_year",
+        "last_year",
+        "status",
+        "monitor_id",
+        "monitor_name",
+        "monitor_city",
+        "monitor_state",
+        "monitor_lat",
+        "monitor_lon",
+        "monitor_km",
+        "km_measured_from",
+        "study_url"
+      ],
+      "bytes": 160892,
+      "sha256": "a18092c6f450444a1fdacba3359a0c1f3a8489c3080296e7b84440b8ce7b2c03"
+    },
+    {
+      "file": "nps-changes/nps-changes.csv",
+      "title": "National Park Service changes log",
+      "description": "One row per meaningful change in official NPS data: new closures, rule and policy changes, entrance fee changes, reservation-system changes and moved nps.gov pages, with the kind of date and the official source.",
+      "source": [
+        {
+          "label": "NPS alerts API",
+          "url": "https://developer.nps.gov/api/v1/alerts"
+        },
+        {
+          "label": "NPS parks API (entrance fees)",
+          "url": "https://developer.nps.gov/api/v1/parks"
+        },
+        {
+          "label": "NPS newsroom",
+          "url": "https://www.nps.gov/aboutus/news/index.htm"
+        }
+      ],
+      "study": "nps-changes",
+      "study_title": "What the Park Service Changed This Week",
+      "source_page": "https://thenationalparknews.com/data/nps-changes/",
+      "url": "https://thenationalparknews.com/data/nps-changes.csv",
+      "rows": 112,
+      "columns": [
+        "date",
+        "week_of",
+        "date_basis",
+        "kind",
+        "park",
+        "park_code",
+        "what_changed",
+        "source_url",
+        "our_story"
+      ],
+      "bytes": 20714,
+      "sha256": "662261167468ca94ff19508242b651cac529df808ed845b536821fca33b278e6"
+    },
+    {
+      "file": "park-closures-tracker/park-closures-tracker.csv",
+      "title": "National park closure-days",
+      "description": "One row per park, day and NPS closure alert in effect that day since Oct 28, 2026, with full or partial closure and a cause from our keyword rules.",
+      "source": [
+        {
+          "label": "NPS alerts API, read daily",
+          "url": "https://developer.nps.gov/api/v1/alerts"
+        }
+      ],
+      "study": "park-closures-tracker",
+      "study_title": "National Park Closures Tracker: Closure-Days by Park, Cause and Month",
+      "source_page": "https://thenationalparknews.com/data/park-closures-tracker/",
+      "url": "https://thenationalparknews.com/data/park-closures-tracker.csv",
+      "rows": 3667,
+      "columns": [
+        "park",
+        "park_code",
+        "date",
+        "closure_type",
+        "cause",
+        "nps_category",
+        "alert_title",
+        "nps_url"
+      ],
+      "bytes": 677689,
+      "sha256": "fbcae0f8c08964a416ba27b8c3bc240df09e031b0ea9e6c98b8d85b89698c9a7"
+    },
+    {
+      "file": "park-fees-calculator/park-fees.csv",
+      "title": "National park entrance fees and the nonresident fee",
+      "description": "One row per national park: the standard private-vehicle, per-person and motorcycle entrance fees, whether the $100 nonresident fee applies, and the gate cost for two adults in one car as US residents and as overseas visitors, each with its official source and the day it was checked.",
+      "source": [
+        {
+          "label": "NPS API, entrance fees",
+          "url": "https://developer.nps.gov/api/v1/parks"
+        },
+        {
+          "label": "NPS nonresident fees",
+          "url": "https://www.nps.gov/aboutus/nonresident-fees.htm"
+        }
+      ],
+      "study": "park-fees-calculator",
+      "study_title": "US National Park Fees for Overseas Visitors: Calculator and Data",
+      "source_page": "https://thenationalparknews.com/data/park-fees-calculator/",
+      "url": "https://thenationalparknews.com/data/park-fees.csv",
+      "rows": 64,
+      "columns": [
+        "park",
+        "park_code",
+        "slug",
+        "fee_area",
+        "charges_entrance",
+        "vehicle_fee_usd",
+        "person_fee_usd",
+        "motorcycle_fee_usd",
+        "lower_season_rate",
+        "nonresident_fee_usd",
+        "us_couple_one_car_usd",
+        "overseas_couple_one_car_usd",
+        "fee_source_url",
+        "fee_checked",
+        "nonresident_source_url",
+        "nonresident_checked",
+        "recheck_by"
+      ],
+      "bytes": 12726,
+      "sha256": "e440c98080b58b27fe640226fbbd494d4a708870f489c78ee96c15772a70f1f1"
+    },
+    {
+      "file": "park-months/all.csv",
+      "title": "Park visits by month",
+      "description": "Recreation visits and visits per day for each month, for every park, with the comparison month.",
+      "source": [
+        {
+          "label": "NPS Visitor Use Statistics (monthly recreation visits)",
+          "url": "https://irma.nps.gov/Stats/"
+        }
+      ],
+      "study": "park-months",
+      "study_title": "National park visits by month and day",
+      "source_page": "https://thenationalparknews.com/data/park-months/",
+      "url": "https://thenationalparknews.com/data/park-months/all.csv",
+      "rows": 3840,
+      "columns": [
+        "park",
+        "slug",
+        "unit",
+        "year",
+        "month",
+        "month_number",
+        "recreation_visits",
+        "calendar_days",
+        "visits_per_calendar_day",
+        "period",
+        "pooled_daily_mean",
+        "comparison_month",
+        "comparison_daily_mean",
+        "difference_pct_lower",
+        "years_lower",
+        "years_compared",
+        "source",
+        "monthly_source_checked",
+        "annual_reference",
+        "annual_total_checked",
+        "annual_reference_read"
+      ],
+      "bytes": 1257488,
+      "sha256": "73199515f812a57d80a8b4f839a74ca6a605644c7351f1f11140c11de5bc9181"
+    },
+    {
+      "file": "park-months/adjacent-months.csv",
+      "title": "Peak month versus the month next to it",
+      "description": "For each park, average daily visits in its peak month and the neighboring month, and whether the neighbor was quieter.",
+      "source": [
+        {
+          "label": "NPS Visitor Use Statistics (monthly recreation visits)",
+          "url": "https://irma.nps.gov/Stats/"
+        }
+      ],
+      "study": "park-months",
+      "study_title": "National park visits by month and day",
+      "source_page": "https://thenationalparknews.com/data/park-months/",
+      "url": "https://thenationalparknews.com/data/adjacent-months.csv",
+      "rows": 64,
+      "columns": [
+        "park",
+        "slug",
+        "unit",
+        "training_years",
+        "peak",
+        "neighbor",
+        "training_peak_daily",
+        "training_neighbor_daily",
+        "peak_daily_2024",
+        "neighbor_daily_2024",
+        "pct_change_from_peak_2024",
+        "lower_2024",
+        "peak_daily_2025",
+        "neighbor_daily_2025",
+        "pct_change_from_peak_2025",
+        "lower_2025",
+        "years_lower",
+        "years_tested",
+        "source",
+        "source_checked",
+        "scope"
+      ],
+      "bytes": 31196,
+      "sha256": "d6d8e3220c70d69a112757942ae9708d5274e1d584a2e494b467b503c6051b20"
+    },
+    {
+      "file": "park-reservations-2027/park-reservations-2027.csv",
+      "title": "National park reservations and timed entry, 2027",
+      "description": "One row per park reservation system (vehicle entry, one road, a trail area, a hiking permit or a shuttle): 2027 status, 2026 dates, hours, ticket releases, fees and the official source, each with the day it was last checked.",
+      "source": [
+        {
+          "label": "National Park Service park pages",
+          "url": "https://www.nps.gov/"
+        },
+        {
+          "label": "Recreation.gov",
+          "url": "https://www.recreation.gov/"
+        }
+      ],
+      "study": "park-reservations-2027",
+      "study_title": "National Park Reservations and Timed Entry 2027: The Tracker",
+      "source_page": "https://thenationalparknews.com/data/park-reservations-2027/",
+      "url": "https://thenationalparknews.com/data/park-reservations-2027.csv",
+      "rows": 16,
+      "columns": [
+        "park_slug",
+        "park",
+        "system",
+        "kind",
+        "needed_to_enter",
+        "status_2027",
+        "dates",
+        "season_2026",
+        "season_2027",
+        "hours",
+        "tickets_release",
+        "fee",
+        "what_changed",
+        "book_url",
+        "source_url",
+        "last_checked",
+        "recheck_by"
+      ],
+      "bytes": 9368,
+      "sha256": "89b9aa942b5fd8b8294bb092ea09fa6f1b5ef8301fc20b754965039e40d31d27"
+    },
+    {
+      "file": "park-reservations-2027/park-reservations-changes.csv",
+      "title": "National park reservation changes log",
+      "description": "Dated changes to park reservation and timed-entry systems, one line per official announcement or page change, newest first.",
+      "source": [
+        {
+          "label": "National Park Service park pages and news releases",
+          "url": "https://www.nps.gov/"
+        }
+      ],
+      "study": "park-reservations-2027",
+      "study_title": "National Park Reservations and Timed Entry 2027: The Tracker",
+      "source_page": "https://thenationalparknews.com/data/park-reservations-2027/",
+      "url": "https://thenationalparknews.com/data/park-reservations-changes.csv",
+      "rows": 10,
+      "columns": [
+        "date",
+        "date_basis",
+        "park_slug",
+        "system_id",
+        "change",
+        "source_label",
+        "source_url"
+      ],
+      "bytes": 2846,
+      "sha256": "6ff6486472b0528338eaa55cc97ab9d2aa1544406c496a79ea896f3a0e9c54ce"
+    },
+    {
+      "file": "parks-in-data/parks-in-data.csv",
+      "title": null,
+      "description": null,
+      "source": [],
+      "study": "parks-in-data",
+      "study_title": "National parks in data: the yearly report",
+      "source_page": "https://thenationalparknews.com/data/parks-in-data/",
+      "url": "https://thenationalparknews.com/data/parks-in-data.csv",
+      "rows": 32,
+      "columns": [
+        "section",
+        "slug",
+        "title",
+        "kind",
+        "headline_value",
+        "headline_label",
+        "finding",
+        "url",
+        "last_checked",
+        "published"
+      ],
+      "bytes": 10438,
+      "sha256": "702b64c605ee2f8e5b56f08775f59b4982fc825a23e8af1f69a06a6f461f2dce"
+    },
+    {
+      "file": "passport-stamps/locations.csv",
+      "title": "Passport stamp locations",
+      "description": "Every Passport To Your National Parks cancellation stamp location the NPS lists for each national park, with type, and coordinates, standard hours and the NPS note when the name matches one NPS visitor center.",
+      "source": [
+        {
+          "label": "NPS API: passportstamplocations",
+          "url": "https://developer.nps.gov/api/v1/passportstamplocations"
+        },
+        {
+          "label": "NPS API: visitorcenters",
+          "url": "https://developer.nps.gov/api/v1/visitorcenters"
+        }
+      ],
+      "study": "passport-stamps",
+      "study_title": "National Park Passport Stamp Locator",
+      "source_page": "https://thenationalparknews.com/data/passport-stamps/",
+      "url": "https://thenationalparknews.com/data/passport-stamps/locations.csv",
+      "rows": 212,
+      "columns": [
+        "nps_code",
+        "parks",
+        "stamp_location",
+        "type",
+        "visitor_center_match",
+        "match_rule",
+        "lat",
+        "lon",
+        "standard_hours",
+        "nps_hours_page",
+        "nps_stamp_note",
+        "stamp_list_checked"
+      ],
+      "bytes": 49707,
+      "sha256": "0ecdfd4c84d8251d9833bedfa2e6662f38c5ec2f1c537ed6d50ce043e118a609"
+    },
+    {
+      "file": "passport-stamps/parks.csv",
+      "title": "Passport stamp locations by park",
+      "description": "How many Passport To Your National Parks stamp locations the NPS lists for each national park, by type. Parks that share an NPS code share one list.",
+      "source": [
+        {
+          "label": "NPS API: passportstamplocations",
+          "url": "https://developer.nps.gov/api/v1/passportstamplocations"
+        }
+      ],
+      "study": "passport-stamps",
+      "study_title": "National Park Passport Stamp Locator",
+      "source_page": "https://thenationalparknews.com/data/passport-stamps/",
+      "url": "https://thenationalparknews.com/data/passport-stamps/parks.csv",
+      "rows": 64,
+      "columns": [
+        "park",
+        "slug",
+        "nps_code",
+        "states",
+        "stamp_locations",
+        "at_visitor_centers",
+        "at_other_places",
+        "at_campgrounds",
+        "matched_to_visitor_center",
+        "shares_list_with",
+        "stamp_list_checked"
+      ],
+      "bytes": 5175,
+      "sha256": "d204f2e403feeefe83ea98460f34d545bcf8acac249485a3dca91f6f336390dd"
+    },
+    {
+      "file": "road-opening-forecast/road-opening-forecast.csv",
+      "title": "Road opening forecast",
+      "description": "One row per seasonal park road: the window it opened in during half of past years (25th to 75th percentile), wider range (10th to 90th), snowpack percent of median, and how often the window caught the real opening in a leave-one-year-out back-test.",
+      "source": [
+        {
+          "label": "USDA NRCS AWDB snowpack (SNOTEL)",
+          "url": "https://wcc.sc.egov.usda.gov/awdbRestApi/"
+        },
+        {
+          "label": "NPS and WSDOT opening dates, linked in each row",
+          "url": null
+        }
+      ],
+      "study": "road-opening-forecast",
+      "study_title": "When will the big park roads open? Road-opening forecast",
+      "source_page": "https://thenationalparknews.com/roads/opening-forecast/",
+      "url": "https://thenationalparknews.com/data/road-opening-forecast.csv",
+      "rows": 9,
+      "columns": [
+        "road",
+        "park",
+        "park_code",
+        "season",
+        "basis",
+        "half_of_years_from",
+        "half_of_years_to",
+        "range_from",
+        "range_to",
+        "snowpack_pct_of_median",
+        "snowpack_as_of",
+        "snowpack_basis",
+        "backtest_years",
+        "backtest_hits",
+        "backtest_hit_rate",
+        "history_window_hit_rate",
+        "backtest_skill",
+        "april1_backtest_years",
+        "april1_backtest_hit_rate",
+        "april1_backtest_skill",
+        "stations",
+        "opening_history_source"
+      ],
+      "bytes": 2726,
+      "sha256": "df0c87c40c52aefd1c9ff37d80707793b1391100c32e73acba9ce89cfdc27ca7"
+    },
+    {
+      "file": "road-opening-forecast/road-opening-forecast-backtest.csv",
+      "title": "Road opening forecast back-test",
+      "description": "One row per road, snowpack date and past season: the window the forecast would have given with that season left out, and the real opening date.",
+      "source": [
+        {
+          "label": "USDA NRCS AWDB snowpack (SNOTEL)",
+          "url": "https://wcc.sc.egov.usda.gov/awdbRestApi/"
+        },
+        {
+          "label": "NPS and WSDOT opening dates (road opening history)",
+          "url": "https://thenationalparknews.com/data/road-opening-history.csv"
+        }
+      ],
+      "study": "road-opening-forecast",
+      "study_title": "When will the big park roads open? Road-opening forecast",
+      "source_page": "https://thenationalparknews.com/roads/opening-forecast/",
+      "url": "https://thenationalparknews.com/data/road-opening-forecast-backtest.csv",
+      "rows": 711,
+      "columns": [
+        "road",
+        "park_code",
+        "snowpack_basis",
+        "season",
+        "snowpack_pct_of_median",
+        "opened",
+        "half_of_years_from",
+        "half_of_years_to",
+        "range_from",
+        "range_to",
+        "in_window",
+        "days_outside_window",
+        "in_history_window",
+        "analog_seasons"
+      ],
+      "bytes": 114940,
+      "sha256": "46f076e13960c03428004a0156e29956f5daf5648d3a6841fbbfffcec3ba4599"
+    },
+    {
+      "file": "road-opening-history/road-opening-history.csv",
+      "title": "Road opening and closing history",
+      "description": "Year-by-year opening and closing dates for the big seasonal park roads, each with its source.",
+      "source": [
+        {
+          "label": "NPS and state transportation agency records, linked in each row",
+          "url": null
+        }
+      ],
+      "study": "road-opening-history",
+      "study_title": "National park road opening dates",
+      "source_page": "https://thenationalparknews.com/road-opening-dates/",
+      "url": "https://thenationalparknews.com/data/road-opening-history.csv",
+      "rows": 894,
+      "columns": [
+        "park_slug",
+        "park_code",
+        "road",
+        "segment",
+        "event",
+        "year",
+        "date",
+        "note",
+        "source_url",
+        "source_level",
+        "archive_checked",
+        "date_precision",
+        "season_year",
+        "calendar_year",
+        "event_state",
+        "exception"
+      ],
+      "bytes": 204017,
+      "sha256": "9eeec80c3d183758eaaf7443d913e69ae1a61a01749358e5ec03a433d1aaa62a"
+    },
+    {
+      "file": "rv-by-the-numbers/rv-by-the-numbers.csv",
+      "title": "RV limits by park",
+      "description": "Campground length limits, Recreation.gov site lengths, hookups, dump stations and the strictest road limit for every park.",
+      "source": [
+        {
+          "label": "NPS park pages and Recreation.gov campground records, linked in each row",
+          "url": null
+        }
+      ],
+      "study": "rv-by-the-numbers",
+      "study_title": "RVs in National Parks, by the Numbers",
+      "source_page": "https://thenationalparknews.com/rv/by-the-numbers/",
+      "url": "https://thenationalparknews.com/data/rv-by-the-numbers.csv",
+      "rows": 64,
+      "columns": [
+        "park_slug",
+        "park_name",
+        "access",
+        "open_campgrounds",
+        "campgrounds_with_published_limit",
+        "longest_published_site_ft",
+        "longest_campground",
+        "campgrounds_fit_30ft",
+        "campgrounds_fit_35ft",
+        "campgrounds_fit_40ft",
+        "recgov_sites_measured",
+        "recgov_sites_35ft_plus",
+        "recgov_sites_40ft_plus",
+        "hookup_campgrounds",
+        "hookup_sites",
+        "dump_station_campgrounds",
+        "road_rules_total",
+        "road_rules_with_size_limits",
+        "strictest_road_length_ft",
+        "strictest_road_rule",
+        "checked_date",
+        "source_url",
+        "road_source_url",
+        "limiting_segment",
+        "limiting_segment_checked_date",
+        "limiting_segment_check_scope"
+      ],
+      "bytes": 15094,
+      "sha256": "d7bf8d6e76d8ab5f6c3103ce7f22bbaebf8aa4471049874ca73ff2a39f9fb2f8"
+    },
+    {
+      "file": "rv-by-the-numbers/rv-road-segments.csv",
+      "title": "RV road and tunnel limits",
+      "description": "Every measured road and tunnel rule for RVs and trailers, one row per segment.",
+      "source": [
+        {
+          "label": "NPS park pages, linked in each row",
+          "url": null
+        }
+      ],
+      "study": "rv-by-the-numbers",
+      "study_title": "RVs in National Parks, by the Numbers",
+      "source_page": "https://thenationalparknews.com/rv/by-the-numbers/",
+      "url": "https://thenationalparknews.com/data/rv-road-segments.csv",
+      "rows": 50,
+      "columns": [
+        "park_slug",
+        "park",
+        "segment",
+        "rule",
+        "published_length_ft",
+        "single_ft",
+        "combined_ft",
+        "trailer_ft",
+        "width_ft",
+        "height_ft",
+        "no_trailer",
+        "no_rv",
+        "summary",
+        "source_url",
+        "checked_date",
+        "check_scope"
+      ],
+      "bytes": 11012,
+      "sha256": "667cebf02ae8139a864ec9b9a9018fde9cd158c5a5885cbdaefb14f2d528df98"
+    },
+    {
+      "file": "sellout-report/data.csv",
+      "title": "Campsite sell-outs by campground",
+      "description": "One row per watched campground: release mornings, same-day sell-outs, median minutes to sell out and inventory decline.",
+      "source": [
+        {
+          "label": "Recreation.gov campsite availability, read by our release-day tracker",
+          "url": "https://www.recreation.gov/"
+        }
+      ],
+      "study": "sellout-report",
+      "study_title": "Which National Park Campsites Sell Out Fastest?",
+      "source_page": "https://thenationalparknews.com/camping/sellout-report/",
+      "url": "https://thenationalparknews.com/camping/sellout-report/data.csv",
+      "rows": 31,
+      "columns": [
+        "rank",
+        "park",
+        "campground",
+        "recreation_gov_id",
+        "page",
+        "release_mornings",
+        "followed_mornings",
+        "mismatched_followups",
+        "sold_out_same_day",
+        "sold_out_rate",
+        "median_minutes_to_sell_out",
+        "fastest_minutes_to_sell_out",
+        "median_site_nights_released",
+        "median_open_at_first_reading",
+        "median_net_decline_at_peak_check",
+        "median_net_decline_at_last_check",
+        "first_morning",
+        "last_morning"
+      ],
+      "bytes": 5287,
+      "sha256": "89ac27b671f210ca09813b8e9096441e028f4425bcf4f0bf4d18dd13146d4f75"
+    },
+    {
+      "file": "sellout-report/observations.csv",
+      "title": "Campsite release observations",
+      "description": "One row per rolling release, with the readings used to reproduce the sell-out study.",
+      "source": [
+        {
+          "label": "Recreation.gov campsite availability, read by our release-day tracker",
+          "url": "https://www.recreation.gov/"
+        }
+      ],
+      "study": "sellout-report",
+      "study_title": "Which National Park Campsites Sell Out Fastest?",
+      "source_page": "https://thenationalparknews.com/camping/sellout-report/",
+      "url": "https://thenationalparknews.com/camping/sellout-report/observations.csv",
+      "rows": 741,
+      "columns": [
+        "date",
+        "recreation_gov_id",
+        "first_night",
+        "last_night",
+        "released_nights",
+        "site_nights",
+        "release_minute_utc",
+        "first_open_minute",
+        "open_at_first",
+        "morning_minutes_from_first_to_threshold",
+        "followup_status",
+        "minutes_to_threshold",
+        "peak_check_minute",
+        "raw_open_at_peak",
+        "raw_last_minute",
+        "raw_open_at_last",
+        "raw_net_decline_at_last",
+        "relative_net_decline_at_last",
+        "open_minute_50",
+        "open_minute_110",
+        "open_minute_170",
+        "open_minute_230",
+        "open_minute_290",
+        "open_minute_350",
+        "open_minute_410",
+        "open_minute_470",
+        "open_minute_530",
+        "open_minute_590"
+      ],
+      "bytes": 90950,
+      "sha256": "d9eeb359d6e7c4bd673454ee806ce68c0f34874c528481fca43ef1f3759204d7"
+    },
+    {
+      "file": "sellout-report/campsite-sellouts.csv",
+      "title": "Every recorded campsite release morning",
+      "description": "All recorded releases, including month-block releases left out of the sell-out study.",
+      "source": [
+        {
+          "label": "Recreation.gov campsite availability, read by our release-day tracker",
+          "url": "https://www.recreation.gov/"
+        }
+      ],
+      "study": "sellout-report",
+      "study_title": "Which National Park Campsites Sell Out Fastest?",
+      "source_page": "https://thenationalparknews.com/camping/sellout-report/",
+      "url": "https://thenationalparknews.com/data/campsite-sellouts.csv",
+      "rows": 741,
+      "columns": [
+        "date",
+        "park",
+        "campground",
+        "facility_id",
+        "nights_released",
+        "first_night",
+        "last_night",
+        "sites",
+        "minutes_to_half_booked",
+        "minutes_to_sold_out",
+        "site_nights_open_at_last_morning_reading",
+        "block_release"
+      ],
+      "bytes": 58055,
+      "sha256": "7da19598d52dd9a98ea4b4f778a37cbc8d7b8ad27e6c6a1f14330652a6d921f9"
+    },
+    {
+      "file": "visit-lesson/visit-lesson.csv",
+      "title": "Monthly visits for the math worksheet",
+      "description": "Recreation visits and days in the month at Arches and Yosemite, the raw numbers behind the worksheet.",
+      "source": [
+        {
+          "label": "NPS Visitor Use Statistics (monthly recreation visits)",
+          "url": "https://irma.nps.gov/Stats/"
+        }
+      ],
+      "study": "visit-lesson",
+      "study_title": "Can a busier month have quieter days?",
+      "source_page": "https://thenationalparknews.com/tools/visit-lesson/",
+      "url": "https://thenationalparknews.com/data/visit-lesson.csv",
+      "rows": 14,
+      "columns": [
+        "park",
+        "year",
+        "month",
+        "recreation_visits",
+        "calendar_days",
+        "source",
+        "checked"
+      ],
+      "bytes": 2886,
+      "sha256": "ecd9a9b7e2c17cc4540675532cbeb26593fac0482a2cffbd74c1010197af3656"
+    },
+    {
+      "file": "where-campers-come-from/campgrounds.csv",
+      "title": "Where campers come from: campgrounds",
+      "description": "Top five home states, all other states and bookings with no US home on record, for each NPS campground on Recreation.gov in the latest fiscal year. Campgrounds under 500 bookings show no shares.",
+      "source": [
+        {
+          "label": "Recreation.gov RIDB reservation archives",
+          "url": "https://ridb.recreation.gov/download"
+        }
+      ],
+      "study": "where-campers-come-from",
+      "study_title": "Where National Park Campers Come From",
+      "source_page": "https://thenationalparknews.com/data/where-campers-come-from/",
+      "url": "https://thenationalparknews.com/data/where-campers-come-from/campgrounds.csv",
+      "rows": 1597,
+      "columns": [
+        "fy",
+        "facility_id",
+        "campground",
+        "unit",
+        "park_slug",
+        "campground_state",
+        "bookings",
+        "shown",
+        "home_state",
+        "home_state_name",
+        "rank",
+        "share",
+        "approx_bookings",
+        "in_state_share",
+        "out_of_state_share"
+      ],
+      "bytes": 204319,
+      "sha256": "c06679f1e76df0d5d91e35132341e61325163b740cf58914fcdfaedb33ba7c7c"
+    },
+    {
+      "file": "where-campers-come-from/parks.csv",
+      "title": "Where campers come from: parks",
+      "description": "Home-state shares of campsite bookings for each national park with a measured campground, plus in-state and out-of-state shares. A share marked \"at least\" is a floor.",
+      "source": [
+        {
+          "label": "Recreation.gov RIDB reservation archives",
+          "url": "https://ridb.recreation.gov/download"
+        }
+      ],
+      "study": "where-campers-come-from",
+      "study_title": "Where National Park Campers Come From",
+      "source_page": "https://thenationalparknews.com/data/where-campers-come-from/",
+      "url": "https://thenationalparknews.com/data/where-campers-come-from/parks.csv",
+      "rows": 245,
+      "columns": [
+        "fy",
+        "park_slug",
+        "park",
+        "bookings",
+        "campgrounds_measured",
+        "campgrounds_hidden",
+        "home_state",
+        "home_state_name",
+        "share",
+        "approx_bookings",
+        "exact",
+        "in_state_share",
+        "out_of_state_share",
+        "no_us_home_share"
+      ],
+      "bytes": 24847,
+      "sha256": "f241cf53ebd30b446380549794acbf457d72cfda60ffc09a03b79f7c40b487ec"
+    },
+    {
+      "file": "wildflowers/wildflower-peak-windows.csv",
+      "title": "Wildflower peak windows by park",
+      "description": "One row per national park: the weeks when research-grade iNaturalist flowering records usually peak (2015 onward), how much the peak week moves from year to year, a check of the latest finished season against a window built only from earlier years, and this season’s early or late signal. These windows are aggregates of iNaturalist records, which carry their observers’ own licences, some CC BY-NC.",
+      "source": [
+        {
+          "label": "iNaturalist research-grade observations annotated Flowers",
+          "url": "https://www.inaturalist.org/"
+        }
+      ],
+      "study": "wildflowers",
+      "study_title": "When Do Wildflowers Peak? National Park Bloom Forecast and Tracker",
+      "source_page": "https://thenationalparknews.com/wildflowers/",
+      "url": "https://thenationalparknews.com/data/wildflower-peak-windows.csv",
+      "rows": 64,
+      "columns": [
+        "park_slug",
+        "park",
+        "states",
+        "status",
+        "window_start",
+        "window_end",
+        "window_start_doy",
+        "window_end_doy",
+        "peak_week",
+        "peak_doy",
+        "peak_month",
+        "window_weeks",
+        "year_peak_middle_half_start",
+        "year_peak_middle_half_end",
+        "years_used",
+        "years_count",
+        "flowering_records",
+        "check_year",
+        "check_window_from",
+        "check_peak_week",
+        "check_inside_window",
+        "check_miss_days",
+        "next_season",
+        "next_season_signal",
+        "last_season",
+        "as_of",
+        "inaturalist_url"
+      ],
+      "bytes": 18833,
+      "sha256": "7c98e6457321c0e64eebc1ed838eab510e072b0b47d753dd583ac211d84c94c4"
+    },
+    {
+      "file": "wildflowers/wildflower-observations.csv",
+      "title": "Wildflower timing by park",
+      "description": "For each monitored area: whether flowering ran early or late against past years, and why some areas can't be called. These figures are aggregates of iNaturalist records, which carry their observers’ own licences, some CC BY-NC.",
+      "source": [
+        {
+          "label": "iNaturalist flowering records and USDA NRCS snowpack",
+          "url": "https://www.inaturalist.org/"
+        }
+      ],
+      "study": "wildflowers",
+      "study_title": "When Do Wildflowers Peak? National Park Bloom Forecast and Tracker",
+      "source_page": "https://thenationalparknews.com/wildflowers/",
+      "url": "https://thenationalparknews.com/data/wildflower-observations.csv",
+      "rows": 64,
+      "columns": [
+        "park_slug",
+        "park",
+        "states",
+        "observation_area",
+        "as_of",
+        "retrieved_utc",
+        "saved_reading",
+        "status",
+        "season_state",
+        "comparison_year",
+        "year_sample",
+        "year_records",
+        "baseline_years",
+        "baseline_records",
+        "baseline_typical_window",
+        "timing_metric",
+        "timing_difference_days",
+        "reason",
+        "observations",
+        "snow_station",
+        "snow_date",
+        "snow_pct_median",
+        "snow_source"
+      ],
+      "bytes": 29109,
+      "sha256": "36ef663d699fbc019aa72aa8998260cac220f249ecb636d19b8c4f8b924d82d9"
+    },
+    {
+      "file": "yosemite-summers/yosemite-summers.csv",
+      "title": "Yosemite summers: visits, heat and Tioga Road",
+      "description": "Monthly visits, average daily high and the first full Tioga Road opening for each summer month.",
+      "source": [
+        {
+          "label": "NPS Visitor Use Statistics (monthly recreation visits)",
+          "url": "https://irma.nps.gov/Stats/"
+        }
+      ],
+      "study": "yosemite-summers",
+      "study_title": "Five summers at Yosemite",
+      "source_page": "https://thenationalparknews.com/data/yosemite-summers/",
+      "url": "https://thenationalparknews.com/data/yosemite-summers.csv",
+      "rows": 20,
+      "columns": [
+        "year",
+        "month",
+        "park_recreation_visits",
+        "visits_per_calendar_day",
+        "station_id",
+        "observed_days",
+        "calendar_days",
+        "mean_daily_high_F_complete_only",
+        "first_full_tioga_opening_in_year",
+        "station_file",
+        "park_source",
+        "road_source"
+      ],
+      "bytes": 7204,
+      "sha256": "228365b2eef8c7fa85cb662bd5c41759fa25074a9ade59ed020f52b0fe970f72"
+    },
+    {
+      "file": "yosemite-summers/yosemite-daily-highs.csv",
+      "title": "Yosemite daily highs, May to August",
+      "description": "Daily maximum temperature at one Yosemite weather station for each summer day in the study.",
+      "source": [
+        {
+          "label": "NOAA GHCN-Daily",
+          "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/"
+        }
+      ],
+      "study": "yosemite-summers",
+      "study_title": "Five summers at Yosemite",
+      "source_page": "https://thenationalparknews.com/data/yosemite-summers/",
+      "url": "https://thenationalparknews.com/data/yosemite-daily-highs.csv",
+      "rows": 615,
+      "columns": [
+        "date",
+        "station_id",
+        "daily_maximum_tenths_C",
+        "source",
+        "retrieved"
+      ],
+      "bytes": 70768,
+      "sha256": "7e9ca3b8de524b63b9ba9b47fd1fbc35ccc77c626a3a0be345f29edabfd5d029"
+    }
+  ]
+}

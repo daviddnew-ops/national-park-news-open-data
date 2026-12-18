@@ -1,0 +1,65 @@
+park,slug,nps_code,states,stamp_locations,at_visitor_centers,at_other_places,at_campgrounds,matched_to_visitor_center,shares_list_with,stamp_list_checked
+Acadia National Park,acadia,acad,Maine,15,7,4,4,6,,2026-12-04
+National Park of American Samoa,national-park-of-american-samoa,npsa,American Samoa,1,1,0,0,1,,2026-12-04
+Arches National Park,arches,arch,Utah,1,1,0,0,1,,2026-12-04
+Badlands National Park,badlands,badl,South Dakota,2,2,0,0,2,,2026-12-04
+Big Bend National Park,big-bend,bibe,Texas,5,5,0,0,5,,2026-12-04
+Biscayne National Park,biscayne,bisc,Florida,1,1,0,0,1,,2026-12-04
+Black Canyon of the Gunnison National Park,black-canyon-of-the-gunnison,blca,Colorado,2,2,0,0,2,,2026-12-04
+Bryce Canyon National Park,bryce-canyon,brca,Utah,1,1,0,0,1,,2026-12-04
+Canyonlands National Park,canyonlands,cany,Utah,4,4,0,0,4,,2026-12-04
+Capitol Reef National Park,capitol-reef,care,Utah,1,1,0,0,1,,2026-12-04
+Carlsbad Caverns National Park,carlsbad-caverns,cave,New Mexico,1,1,0,0,1,,2026-12-04
+Channel Islands National Park,channel-islands,chis,California,8,6,2,0,6,,2026-12-04
+Chiricahua National Park,chiricahua,chir,Arizona,1,1,0,0,1,,2026-12-04
+Congaree National Park,congaree,cong,South Carolina,1,1,0,0,1,,2026-12-04
+Crater Lake National Park,crater-lake,crla,Oregon,3,2,1,0,1,,2026-12-04
+Cuyahoga Valley National Park,cuyahoga-valley,cuva,Ohio,3,3,0,0,3,,2026-12-04
+Death Valley National Park,death-valley,deva,California; Nevada,1,1,0,0,1,,2026-12-04
+Denali National Park & Preserve,denali,dena,Alaska,6,5,1,0,5,,2026-12-04
+Dry Tortugas National Park,dry-tortugas,drto,Florida,1,1,0,0,1,,2026-12-04
+Everglades National Park,everglades,ever,Florida,5,4,1,0,4,,2026-12-04
+Gates of the Arctic National Park & Preserve,gates-of-the-arctic,gaar,Alaska,4,4,0,0,4,,2026-12-04
+Gateway Arch National Park,gateway-arch,jeff,Missouri,2,1,1,0,2,,2026-12-04
+Glacier National Park,glacier,glac,Montana,3,2,1,0,3,,2026-12-04
+Glacier Bay National Park & Preserve,glacier-bay,glba,Alaska,1,1,0,0,1,,2026-12-04
+Grand Canyon National Park,grand-canyon,grca,Arizona,8,1,7,0,2,,2026-12-04
+Grand Teton National Park,grand-teton,grte,Wyoming,4,4,0,0,4,,2026-12-04
+Great Basin National Park,great-basin,grba,Nevada,2,2,0,0,2,,2026-12-04
+Great Sand Dunes National Park & Preserve,great-sand-dunes,grsa,Colorado,1,1,0,0,1,,2026-12-04
+Great Smoky Mountains National Park,great-smoky-mountains,grsm,North Carolina; Tennessee,4,4,0,0,4,,2026-12-04
+Guadalupe Mountains National Park,guadalupe-mountains,gumo,Texas,3,3,0,0,3,,2026-12-04
+Haleakalā National Park,haleakala,hale,Hawaii,3,3,0,0,3,,2026-12-04
+Hawaiʻi Volcanoes National Park,hawaii-volcanoes,havo,Hawaii,2,2,0,0,2,,2026-12-04
+Hot Springs National Park,hot-springs,hosp,Arkansas,2,1,1,0,1,,2026-12-04
+Indiana Dunes National Park,indiana-dunes,indu,Indiana,3,2,1,0,2,,2026-12-04
+Isle Royale National Park,isle-royale,isro,Michigan,5,3,2,0,3,,2026-12-04
+Joshua Tree National Park,joshua-tree,jotr,California,5,5,0,0,4,,2026-12-04
+Katmai National Park & Preserve,katmai,katm,Alaska,4,3,1,0,3,,2026-12-04
+Kenai Fjords National Park,kenai-fjords,kefj,Alaska,2,2,0,0,2,,2026-12-04
+Kings Canyon National Park,kings-canyon,seki,California,6,6,0,0,6,Sequoia,2026-12-04
+Kobuk Valley National Park,kobuk-valley,kova,Alaska,1,1,0,0,1,,2026-12-04
+Lake Clark National Park & Preserve,lake-clark,lacl,Alaska,1,1,0,0,1,,2026-12-04
+Lassen Volcanic National Park,lassen-volcanic,lavo,California,2,1,1,0,2,,2026-12-04
+Mammoth Cave National Park,mammoth-cave,maca,Kentucky,1,1,0,0,1,,2026-12-04
+Mesa Verde National Park,mesa-verde,meve,Colorado,2,2,0,0,2,,2026-12-04
+Mount Rainier National Park,mount-rainier,mora,Washington,4,4,0,0,4,,2026-12-04
+New River Gorge National Park & Preserve,new-river-gorge,neri,West Virginia,4,4,0,0,4,,2026-12-04
+North Cascades National Park,north-cascades,noca,Washington,4,4,0,0,4,,2026-12-04
+Olympic National Park,olympic,olym,Washington,5,5,0,0,5,,2026-12-04
+Petrified Forest National Park,petrified-forest,pefo,Arizona,8,3,5,0,3,,2026-12-04
+Pinnacles National Park,pinnacles,pinn,California,4,3,1,0,3,,2026-12-04
+Redwood National and State Parks,redwood-national,redw,California,5,5,0,0,5,,2026-12-04
+Rocky Mountain National Park,rocky-mountain,romo,Colorado,2,2,0,0,2,,2026-12-04
+Saguaro National Park,saguaro,sagu,Arizona,3,2,1,0,2,,2026-12-04
+Sequoia National Park,sequoia,seki,California,6,6,0,0,6,Kings Canyon,2026-12-04
+Shenandoah National Park,shenandoah,shen,Virginia,3,2,1,0,2,,2026-12-04
+Theodore Roosevelt National Park,theodore-roosevelt,thro,North Dakota,3,3,0,0,3,,2026-12-04
+Virgin Islands National Park,virgin-islands,viis,U.S. Virgin Islands,1,1,0,0,1,,2026-12-04
+Voyageurs National Park,voyageurs,voya,Minnesota,4,3,1,0,3,,2026-12-04
+White Sands National Park,white-sands,whsa,New Mexico,1,1,0,0,1,,2026-12-04
+Wind Cave National Park,wind-cave,wica,South Dakota,2,1,1,0,1,,2026-12-04
+Wrangell–St. Elias National Park & Preserve,wrangell-st-elias,wrst,Alaska,6,5,1,0,5,,2026-12-04
+Yellowstone National Park,yellowstone,yell,Idaho; Montana; Wyoming,12,10,2,0,10,,2026-12-04
+Yosemite National Park,yosemite,yose,California,4,4,0,0,4,,2026-12-04
+Zion National Park,zion,zion,Utah,3,3,0,0,3,,2026-12-04

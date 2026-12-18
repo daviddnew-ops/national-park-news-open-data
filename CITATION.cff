@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below and link to the study page for the file you used."
+type: dataset
+title: "The National Park News open data"
+abstract: "Data about U.S. national parks collected and published by The National Park News: road opening history, campsite booking lead times and sell-outs, where campers come from, park closures, reservation rules and published permit-lottery odds. Each file is a copy of a CSV published at https://thenationalparknews.com/data/."
+authors:
+  - name: "The National Park News"
+    website: "https://thenationalparknews.com/"
+version: "2026.12.18"
+date-released: "2026-12-18"
+license: CC-BY-4.0
+url: "https://thenationalparknews.com/data/"
+keywords:
+  - national parks
+  - National Park Service
+  - camping
+  - reservations
+  - Recreation.gov
+  - permits
+  - open data

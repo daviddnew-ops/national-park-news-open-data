@@ -1,0 +1,65 @@
+park,park_code,slug,fee_area,charges_entrance,vehicle_fee_usd,person_fee_usd,motorcycle_fee_usd,lower_season_rate,nonresident_fee_usd,us_couple_one_car_usd,overseas_couple_one_car_usd,fee_source_url,fee_checked,nonresident_source_url,nonresident_checked,recheck_by
+Acadia,acad,acadia,Acadia,yes,35,20,30,no,100,35,235,https://www.nps.gov/acad/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Arches,arch,arches,Arches,yes,30,15,25,no,0,30,30,https://www.nps.gov/arch/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Badlands,badl,badlands,Badlands,yes,30,15,25,no,0,30,30,https://www.nps.gov/badl/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Big Bend,bibe,big-bend,Big Bend,yes,30,15,25,no,0,30,30,https://www.nps.gov/bibe/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Biscayne,bisc,biscayne,Biscayne,no,,,,no,0,0,0,https://www.nps.gov/bisc/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Black Canyon of the Gunnison,blca,black-canyon-of-the-gunnison,Black Canyon of the Gunnison,yes,30,15,25,no,0,30,30,https://www.nps.gov/blca/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Bryce Canyon,brca,bryce-canyon,Bryce Canyon,yes,35,20,30,no,100,35,235,https://www.nps.gov/brca/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Canyonlands,cany,canyonlands,Canyonlands,yes,30,15,25,no,0,30,30,https://www.nps.gov/cany/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Capitol Reef,care,capitol-reef,Capitol Reef,yes,20,10,15,no,0,20,20,https://www.nps.gov/care/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Carlsbad Caverns,cave,carlsbad-caverns,Carlsbad Caverns,yes,,15,,no,0,30,30,https://www.nps.gov/cave/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Channel Islands,chis,channel-islands,Channel Islands,no,,,,no,0,0,0,https://www.nps.gov/chis/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Chiricahua,chir,chiricahua,Chiricahua,no,,,,no,0,0,0,https://www.nps.gov/chir/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Congaree,cong,congaree,Congaree,no,,,,no,0,0,0,https://www.nps.gov/cong/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Crater Lake,crla,crater-lake,Crater Lake,yes,30,15,25,yes,0,30,30,https://www.nps.gov/crla/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Cuyahoga Valley,cuva,cuyahoga-valley,Cuyahoga Valley,no,,,,no,0,0,0,https://www.nps.gov/cuva/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Death Valley,deva,death-valley,Death Valley,yes,30,15,25,no,0,30,30,https://www.nps.gov/deva/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Denali,dena,denali,Denali,yes,,15,,no,0,30,30,https://www.nps.gov/dena/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Dry Tortugas,drto,dry-tortugas,Dry Tortugas,yes,,15,,no,0,30,30,https://www.nps.gov/drto/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Everglades,ever,everglades,Everglades,yes,35,20,30,no,100,35,235,https://www.nps.gov/ever/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Gates of the Arctic,gaar,gates-of-the-arctic,Gates of the Arctic,no,,,,no,0,0,0,https://www.nps.gov/gaar/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Gateway Arch,jeff,gateway-arch,Gateway Arch,no,,,,no,0,0,0,https://www.nps.gov/jeff/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Glacier Bay,glba,glacier-bay,Glacier Bay,no,,,,no,0,0,0,https://www.nps.gov/glba/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Glacier,glac,glacier,Glacier,yes,35,20,30,no,100,35,235,https://www.nps.gov/glac/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Grand Canyon,grca,grand-canyon,Grand Canyon,yes,35,20,30,no,100,35,235,https://www.nps.gov/grca/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Grand Teton,grte,grand-teton,Grand Teton,yes,35,20,30,no,100,35,235,https://www.nps.gov/grte/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Great Basin,grba,great-basin,Great Basin,no,,,,no,0,0,0,https://www.nps.gov/grba/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Great Sand Dunes,grsa,great-sand-dunes,Great Sand Dunes,yes,25,15,20,no,0,25,25,https://www.nps.gov/grsa/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Great Smoky Mountains,grsm,great-smoky-mountains,Great Smoky Mountains,no,,,,no,0,0,0,https://www.nps.gov/grsm/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Guadalupe Mountains,gumo,guadalupe-mountains,Guadalupe Mountains,yes,,10,,no,0,20,20,https://www.nps.gov/gumo/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Haleakalā,hale,haleakala,Haleakalā,yes,30,15,25,no,0,30,30,https://www.nps.gov/hale/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Hawaiʻi Volcanoes,havo,hawaii-volcanoes,Hawaiʻi Volcanoes,yes,30,15,25,no,0,30,30,https://www.nps.gov/havo/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Hot Springs,hosp,hot-springs,Hot Springs,no,,,,no,0,0,0,https://www.nps.gov/hosp/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Indiana Dunes,indu,indiana-dunes,Indiana Dunes,yes,25,15,20,no,0,25,25,https://www.nps.gov/indu/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Isle Royale,isro,isle-royale,Isle Royale,yes,,7,,no,0,14,14,https://www.nps.gov/isro/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Joshua Tree,jotr,joshua-tree,Joshua Tree,yes,30,15,25,no,0,30,30,https://www.nps.gov/jotr/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Katmai,katm,katmai,Katmai,no,,,,no,0,0,0,https://www.nps.gov/katm/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Kenai Fjords,kefj,kenai-fjords,Kenai Fjords,no,,,,no,0,0,0,https://www.nps.gov/kefj/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Kings Canyon,seki,kings-canyon,Sequoia & Kings Canyon,yes,35,20,30,no,100,35,235,https://www.nps.gov/seki/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Kobuk Valley,kova,kobuk-valley,Kobuk Valley,no,,,,no,0,0,0,https://www.nps.gov/kova/faqs.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Lake Clark,lacl,lake-clark,Lake Clark,no,,,,no,0,0,0,https://www.nps.gov/lacl/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Lassen Volcanic,lavo,lassen-volcanic,Lassen Volcanic,yes,30,15,25,yes,0,30,30,https://www.nps.gov/lavo/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Mammoth Cave,maca,mammoth-cave,Mammoth Cave,no,,,,no,0,0,0,https://www.nps.gov/maca/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Mesa Verde,meve,mesa-verde,Mesa Verde,yes,30,15,25,yes,0,30,30,https://www.nps.gov/meve/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Mount Rainier,mora,mount-rainier,Mount Rainier,yes,30,15,25,no,0,30,30,https://www.nps.gov/mora/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+American Samoa,npsa,national-park-of-american-samoa,American Samoa,no,,,,no,0,0,0,https://www.nps.gov/npsa/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+New River Gorge,neri,new-river-gorge,New River Gorge,no,,,,no,0,0,0,https://www.nps.gov/neri/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+North Cascades,noca,north-cascades,North Cascades,no,,,,no,0,0,0,https://www.nps.gov/noca/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Olympic,olym,olympic,Olympic,yes,30,15,25,no,0,30,30,https://www.nps.gov/olym/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Petrified Forest,pefo,petrified-forest,Petrified Forest,yes,25,15,20,no,0,25,25,https://www.nps.gov/pefo/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Pinnacles,pinn,pinnacles,Pinnacles,yes,30,15,25,no,0,30,30,https://www.nps.gov/pinn/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Redwood,redw,redwood-national,Redwood,no,,,,no,0,0,0,https://www.nps.gov/redw/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Rocky Mountain,romo,rocky-mountain,Rocky Mountain,yes,35,20,30,yes,100,35,235,https://www.nps.gov/romo/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Saguaro,sagu,saguaro,Saguaro,yes,25,15,20,no,0,25,25,https://www.nps.gov/sagu/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Sequoia,seki,sequoia,Sequoia & Kings Canyon,yes,35,20,30,no,100,35,235,https://www.nps.gov/seki/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Shenandoah,shen,shenandoah,Shenandoah,yes,30,15,25,no,0,30,30,https://www.nps.gov/shen/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Theodore Roosevelt,thro,theodore-roosevelt,Theodore Roosevelt,yes,30,15,25,no,0,30,30,https://www.nps.gov/thro/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Virgin Islands,viis,virgin-islands,Virgin Islands,no,,,,no,0,0,0,https://www.nps.gov/viis/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Voyageurs,voya,voyageurs,Voyageurs,no,,,,no,0,0,0,https://www.nps.gov/voya/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+White Sands,whsa,white-sands,White Sands,yes,25,15,20,no,0,25,25,https://www.nps.gov/whsa/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Wind Cave,wica,wind-cave,Wind Cave,no,,,,no,0,0,0,https://www.nps.gov/wica/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Wrangell–St. Elias,wrst,wrangell-st-elias,Wrangell–St. Elias,no,,,,no,0,0,0,https://www.nps.gov/wrst/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Yellowstone,yell,yellowstone,Yellowstone,yes,35,20,30,no,100,35,235,https://www.nps.gov/yell/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Yosemite,yose,yosemite,Yosemite,yes,35,20,30,no,100,35,235,https://www.nps.gov/yose/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15
+Zion,zion,zion,Zion,yes,35,20,30,no,100,35,235,https://www.nps.gov/zion/planyourvisit/fees.htm,2026-12-04,https://www.nps.gov/aboutus/nonresident-fees.htm,2026-11-18,2027-02-15

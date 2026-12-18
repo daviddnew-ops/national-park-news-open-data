@@ -1,0 +1,28 @@
+rank,campground,park,facility_id,nights_first,nights_last,released_site_nights,first_seen_open,minutes_to_50pct_booked,minutes_to_sell_out,open_at_last_check,open_pct,last_checked,june1_open,june1_released,june1_open_pct,recreation_url
+1,Elkmont,Great Smoky Mountains,232487,2027-06-01,2027-06-01,150,8:19 AM EST,0,170,0,0,6:09 PM EST,0,150,0,https://www.recreation.gov/camping/campgrounds/232487
+2,Colter Bay RV Park,Grand Teton,258831,2027-05-31,2027-06-01,216,8:12 AM EST,0,,40,19,6:02 PM EST,14,108,13,https://www.recreation.gov/camping/campgrounds/258831
+3,The Needles,Canyonlands,251535,2027-06-01,2027-06-01,11,8:09 AM EST,,,1,9,5:59 PM EST,1,11,9,https://www.recreation.gov/camping/campgrounds/251535
+4,Fruita,Capitol Reef,272245,2027-06-01,2027-06-01,64,8:16 AM EST,,,11,17,6:06 PM EST,11,64,17,https://www.recreation.gov/camping/campgrounds/272245
+5,Watchman,Zion,232445,2027-06-01,2027-06-01,184,8:10 AM EST,,,51,28,6:00 PM EST,51,184,28,https://www.recreation.gov/camping/campgrounds/232445
+6,Cades Cove,Great Smoky Mountains,232488,2027-06-01,2027-06-01,160,8:20 AM EST,,,94,59,6:10 PM EST,94,160,59,https://www.recreation.gov/camping/campgrounds/232488
+7,Signal Mountain,Grand Teton,247663,2027-06-01,2027-06-01,78,8:15 AM EST,,,46,59,6:05 PM EST,46,78,59,https://www.recreation.gov/camping/campgrounds/247663
+8,North,Bryce Canyon,234058,2027-06-01,2027-06-01,96,8:12 AM EST,,,59,61,6:02 PM EST,59,96,61,https://www.recreation.gov/camping/campgrounds/234058
+9,Jenny Lake,Grand Teton,247664,2027-06-01,2027-06-01,49,8:17 AM EST,,,34,69,6:07 PM EST,34,49,69,https://www.recreation.gov/camping/campgrounds/247664
+10,Potwisha,Sequoia,249979,2027-03-31,2027-04-01,74,8:08 AM EST,,,56,76,5:58 PM EST,,,,https://www.recreation.gov/camping/campgrounds/249979
+11,Cottonwood,Theodore Roosevelt,251160,2027-06-01,2027-06-01,70,8:15 AM EST,,,53,76,6:05 PM EST,53,70,76,https://www.recreation.gov/camping/campgrounds/251160
+12,Smokemont,Great Smoky Mountains,232486,2027-06-01,2027-06-01,137,8:11 AM EST,,,109,80,6:01 PM EST,109,137,80,https://www.recreation.gov/camping/campgrounds/232486
+13,Headwaters,Grand Teton,258832,2027-06-01,2027-06-01,75,8:20 AM EST,,,61,81,6:10 PM EST,61,75,81,https://www.recreation.gov/camping/campgrounds/258832
+14,Mather,Grand Canyon,232490,2027-06-01,2027-06-01,288,8:15 AM EST,,,253,88,6:05 PM EST,253,288,88,https://www.recreation.gov/camping/campgrounds/232490
+15,Look Rock,Great Smoky Mountains,10207636,2027-06-01,2027-06-01,65,8:16 AM EST,,,58,89,6:06 PM EST,58,65,89,https://www.recreation.gov/camping/campgrounds/10207636
+16,Desert View,Grand Canyon,258825,2027-06-01,2027-06-01,49,8:07 AM EST,,,45,92,5:57 PM EST,45,49,92,https://www.recreation.gov/camping/campgrounds/258825
+17,Pinnacles,Pinnacles,234015,2027-06-01,2027-06-01,133,8:11 AM EST,,,124,93,6:01 PM EST,124,133,93,https://www.recreation.gov/camping/campgrounds/234015
+18,Balsam Mountain,Great Smoky Mountains,273848,2027-06-01,2027-06-01,42,8:17 AM EST,,,40,95,6:07 PM EST,40,42,95,https://www.recreation.gov/camping/campgrounds/273848
+19,Jumbo Rocks,Joshua Tree,272300,2027-06-01,2027-06-01,119,8:12 AM EST,,,115,97,6:02 PM EST,115,119,97,https://www.recreation.gov/camping/campgrounds/272300
+20,Cosby,Great Smoky Mountains,232479,2027-06-01,2027-06-01,62,8:20 AM EST,,,60,97,6:10 PM EST,60,62,97,https://www.recreation.gov/camping/campgrounds/232479
+21,Black Rock,Joshua Tree,232473,2027-06-01,2027-06-01,94,8:13 AM EST,,,92,98,6:03 PM EST,92,94,98,https://www.recreation.gov/camping/campgrounds/232473
+22,Deep Creek,Great Smoky Mountains,10041304,2027-06-01,2027-06-01,90,8:14 AM EST,,,89,99,6:04 PM EST,89,90,99,https://www.recreation.gov/camping/campgrounds/10041304
+23,Indian Cove,Joshua Tree,232472,2027-06-01,2027-06-01,97,8:25 AM EST,,,97,100,6:15 PM EST,97,97,100,https://www.recreation.gov/camping/campgrounds/232472
+24,Butte Lake,Lassen Volcanic,234156,2027-06-01,2027-06-01,77,8:15 AM EST,,,77,100,6:05 PM EST,77,77,100,https://www.recreation.gov/camping/campgrounds/234156
+25,Dunewood,Indiana Dunes,258887,2027-06-01,2027-06-01,63,8:16 AM EST,,,63,100,6:06 PM EST,63,63,100,https://www.recreation.gov/camping/campgrounds/258887
+26,Cottonwood,Joshua Tree,272299,2027-06-01,2027-06-01,59,8:07 AM EST,,,59,100,5:57 PM EST,59,59,100,https://www.recreation.gov/camping/campgrounds/272299
+27,Ryan,Joshua Tree,10056207,2027-06-01,2027-06-01,30,8:08 AM EST,,,30,100,5:58 PM EST,30,30,100,https://www.recreation.gov/camping/campgrounds/10056207

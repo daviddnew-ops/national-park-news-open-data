@@ -1,0 +1,64 @@
+park,slugs,irma_units,window,recreation_visits,unintentional_deaths,unintentional_deaths_per_million_visits,unintentional_range_low_95,unintentional_range_high_95,unintentional_rate_status,deaths,all_cause_deaths_per_million_visits,range_low_95,range_high_95,rate_status,top_cause_group,provisional_window,provisional_deaths,provisional_visits,provisional_deaths_per_million_visits
+Acadia,acadia,ACAD,2014-2019,19161838,6,0.3131,0.1149,0.6815,unreliable,13,0.6784,0.3612,1.1601,unreliable,,2020-2025,11,22629261,0.4861
+American Samoa,national-park-of-american-samoa,NPSA,2014-2019,214837,0,,,,too-few-visits,0,,,,too-few-visits,,2020-2025,0,93161,
+Arches,arches,ARCH,2014-2019,9132019,4,0.4380,0.1193,1.1215,unreliable,9,0.9855,0.4507,1.8709,unreliable,,2020-2025,9,8965913,1.0038
+Badlands,badlands,BADL,2014-2019,5887976,2,0.3397,0.0411,1.2270,unreliable,3,0.5095,0.1051,1.4890,unreliable,,2020-2025,3,6427973,0.4667
+Big Bend,big-bend,BIBE,2014-2019,2428338,6,2.4708,0.9067,5.3779,unreliable,15,6.1771,3.4573,10.1881,unreliable,,2020-2025,19,3127925,6.0743
+Biscayne,biscayne,BISC,2014-2019,3173354,3,0.9454,0.1950,2.7628,unreliable,4,1.2605,0.3434,3.2274,unreliable,,2020-2025,6,3379470,1.7754
+Black Canyon of the Gunnison,black-canyon-of-the-gunnison,BLCA,2014-2019,1679152,1,0.5955,0.0151,3.3181,unreliable,2,1.1911,0.1442,4.3026,unreliable,,2020-2025,5,1890804,2.6444
+Bryce Canyon,bryce-canyon,BRCA,2014-2019,13392721,0,0.0000,0.0000,0.2754,unreliable,2,0.1493,0.0181,0.5394,unreliable,,2020-2025,4,12850626,0.3113
+Canyonlands,canyonlands,CANY,2014-2019,4168972,6,1.4392,0.5282,3.1325,unreliable,11,2.6385,1.3171,4.7211,unreliable,,2020-2025,11,4599526,2.3916
+Capitol Reef,capitol-reef,CARE,2014-2019,6396758,4,0.6253,0.1704,1.6011,unreliable,7,1.0943,0.4400,2.2547,unreliable,,2020-2025,1,7693826,0.1300
+Carlsbad Caverns,carlsbad-caverns,CAVE,2014-2019,2736431,2,0.7309,0.0885,2.6402,unreliable,2,0.7309,0.0885,2.6402,unreliable,,2020-2025,2,2189384,0.9135
+Channel Islands,channel-islands,CHIS,2014-2019,2191351,1,0.4563,0.0116,2.5426,unreliable,3,1.3690,0.2823,4.0009,unreliable,,2020-2025,3,1628300,1.8424
+Chiricahua,chiricahua,CHIR,2014-2019,337726,0,,,,too-few-visits,0,,,,too-few-visits,,2020-2025,0,363962,
+Congaree,congaree,CONG,2014-2019,816447,0,,,,too-few-visits,1,,,,too-few-visits,,2020-2025,0,1319005,0.0000
+Crater Lake,crater-lake,CRLA,2014-2019,4043484,3,0.7419,0.1530,2.1682,unreliable,8,1.9785,0.8542,3.8984,unreliable,,2020-2025,1,3542670,0.2823
+Cuyahoga Valley,cuyahoga-valley,CUVA,2014-2019,13458780,1,0.0743,0.0019,0.4140,unreliable,15,1.1145,0.6238,1.8382,unreliable,,2020-2025,25,17042053,1.4670
+Death Valley,death-valley,DEVA,2014-2019,8266870,18,2.1774,1.2904,3.4412,unreliable,29,3.5080,2.3493,5.0380,steady,,2020-2025,34,6955686,4.8881
+Denali,denali,DENA,2014-2019,3518105,13,3.6952,1.9675,6.3189,unreliable,22,6.2534,3.9190,9.4677,steady,,2020-2025,12,2220182,5.4050
+Dry Tortugas,dry-tortugas,DRTO,2014-2019,399679,4,,,,too-few-visits,5,,,,too-few-visits,,2020-2025,2,469361,
+Everglades,everglades,EVER,2014-2019,5853216,7,1.1959,0.4808,2.4641,unreliable,9,1.5376,0.7031,2.9189,unreliable,,2020-2025,10,5130012,1.9493
+Gates of the Arctic,gates-of-the-arctic,GAAR,2014-2019,64747,0,,,,too-few-visits,0,,,,too-few-visits,,2020-2025,0,57566,
+Gateway Arch,gateway-arch,JEFF,2014-2019,10257279,0,0.0000,0.0000,0.3596,unreliable,0,0.0000,0.0000,0.3596,unreliable,,2020-2025,1,10444792,0.0957
+Glacier,glacier,GLAC,2014-2019,16971925,12,0.7071,0.3653,1.2351,unreliable,21,1.2373,0.7659,1.8914,steady,,2020-2025,20,16967906,1.1787
+Glacier Bay,glacier-bay,GLBA,2014-2019,3389310,6,1.7703,0.6497,3.8531,unreliable,6,1.7703,0.6497,3.8531,unreliable,,2020-2025,1,2821259,0.3545
+Grand Canyon,grand-canyon,GRCA,2014-2019,34856462,34,0.9754,0.6755,1.3631,steady,103,2.9550,2.4119,3.5838,steady,Medical - Not during physical activity,2020-2025,70,26245397,2.6671
+Grand Teton,grand-teton,GRTE,2014-2019,19425154,25,1.2870,0.8329,1.8999,steady,30,1.5444,1.0420,2.2047,steady,Fall,2020-2025,16,20827067,0.7682
+Great Basin,great-basin,GRBA,2014-2019,821419,0,,,,too-few-visits,1,,,,too-few-visits,,2020-2025,1,863781,
+Great Sand Dunes,great-sand-dunes,GRSA,2014-2019,2416981,1,0.4137,0.0105,2.3052,unreliable,2,0.8275,0.1002,2.9891,unreliable,,2020-2025,0,2939951,0.0000
+Great Smoky Mountains,great-smoky-mountains,GRSM,2014-2019,67432572,37,0.5487,0.3863,0.7563,steady,65,0.9639,0.7439,1.2286,steady,Motor Vehicle Crash,2020-2025,62,76212321,0.8135
+Guadalupe Mountains,guadalupe-mountains,GUMO,2014-2019,1104679,2,1.8105,0.2193,6.5401,unreliable,4,3.6210,0.9866,9.2711,unreliable,,2020-2025,3,1274431,2.3540
+Haleakalā,haleakala,HALE,2014-2019,6773238,3,0.4429,0.0913,1.2944,unreliable,5,0.7382,0.2397,1.7227,unreliable,,2020-2025,1,4637424,0.2156
+Hawaiʻi Volcanoes,hawaii-volcanoes,HAVO,2014-2019,9915214,5,0.5043,0.1637,1.1768,unreliable,8,0.8068,0.3483,1.5898,unreliable,,2020-2025,6,8365224,0.7173
+Hot Springs,hot-springs,HOSP,2014-2019,8922602,3,0.3362,0.0693,0.9826,unreliable,3,0.3362,0.0693,0.9826,unreliable,,2020-2025,2,13616622,0.1469
+Indiana Dunes,indiana-dunes,INDU,2014-2019,10940625,5,0.4570,0.1484,1.0665,unreliable,7,0.6398,0.2572,1.3183,unreliable,,2020-2025,15,16405094,0.9144
+Isle Royale,isle-royale,ISRO,2014-2019,138614,0,,,,too-few-visits,1,,,,too-few-visits,,2020-2025,1,144653,
+Joshua Tree,joshua-tree,JOTR,2014-2019,14905494,6,0.4025,0.1477,0.8762,unreliable,16,1.0734,0.6136,1.7432,unreliable,,2020-2025,8,17717158,0.4515
+Katmai,katmai,KATM,2014-2019,266335,1,,,,too-few-visits,2,,,,too-few-visits,,2020-2025,0,214655,
+Kenai Fjords,kenai-fjords,KEFJ,2014-2019,1895692,0,0.0000,0.0000,1.9459,unreliable,0,0.0000,0.0000,1.9459,unreliable,,2020-2025,0,2149969,0.0000
+Kobuk Valley,kobuk-valley,KOVA,2014-2019,61703,0,,,,too-few-visits,0,,,,too-few-visits,,2020-2025,0,82285,
+Lake Clark,lake-clark,LACL,2014-2019,109411,2,,,,too-few-visits,4,,,,too-few-visits,,2020-2025,1,96424,
+Lassen Volcanic,lassen-volcanic,LAVO,2014-2019,2960867,1,0.3377,0.0086,1.8818,unreliable,1,0.3377,0.0086,1.8818,unreliable,,2020-2025,2,2629606,0.7606
+Mammoth Cave,mammoth-cave,MACA,2014-2019,3348686,2,0.5972,0.0723,2.1575,unreliable,8,2.3890,1.0314,4.7073,unreliable,,2020-2025,3,3531539,0.8495
+Mesa Verde,mesa-verde,MEVE,2014-2019,3365826,0,0.0000,0.0000,1.0960,unreliable,4,1.1884,0.3238,3.0428,unreliable,,2020-2025,2,2784133,0.7184
+Mount Rainier,mount-rainier,MORA,2014-2019,8294382,20,2.4113,1.4729,3.7240,steady,26,3.1347,2.0477,4.5930,steady,Fall,2020-2025,23,9382854,2.4513
+New River Gorge,new-river-gorge,NERI,2014-2019,7098489,9,1.2679,0.5798,2.4068,unreliable,42,5.9168,4.2643,7.9977,steady,,2020-2025,38,9808217,3.8743
+North Cascades,north-cascades,NOCA,2014-2019,171807,7,,,,too-few-visits,11,,,,too-few-visits,,2020-2025,7,182655,
+Olympic,olympic,OLYM,2014-2019,19650111,10,0.5089,0.2440,0.9359,unreliable,29,1.4758,0.9884,2.1195,steady,,2020-2025,21,17900031,1.1732
+Petrified Forest,petrified-forest,PEFO,2014-2019,4189565,0,0.0000,0.0000,0.8805,unreliable,0,0.0000,0.0000,0.8805,unreliable,,2020-2025,1,2875722,0.3477
+Pinnacles,pinnacles,PINN,2014-2019,1251433,1,0.7991,0.0202,4.4522,unreliable,2,1.5982,0.1935,5.7731,unreliable,,2020-2025,2,1828124,1.0940
+Redwood,redwood-national,REDW,2014-2019,2924864,7,2.3933,0.9622,4.9311,unreliable,15,5.1284,2.8704,8.4586,unreliable,,2020-2025,10,3393924,2.9464
+Rocky Mountain,rocky-mountain,ROMO,2014-2019,25806013,13,0.5038,0.2682,0.8614,unreliable,35,1.3563,0.9447,1.8862,steady,,2020-2025,25,24482088,1.0212
+Saguaro,saguaro,SAGU,2014-2019,5189835,3,0.5781,0.1192,1.6893,unreliable,9,1.7342,0.7930,3.2920,unreliable,,2020-2025,2,5555230,0.3600
+Sequoia & Kings Canyon,sequoia kings-canyon,SEQU KICA,2014-2019,10760110,34,3.1598,2.1883,4.4155,steady,49,4.5539,3.3690,6.0204,steady,Fall,2020-2025,27,10418535,2.5915
+Shenandoah,shenandoah,SHEN,2014-2019,8163796,3,0.3675,0.0758,1.0739,unreliable,19,2.3273,1.4012,3.6344,unreliable,,2020-2025,22,9686248,2.2713
+Theodore Roosevelt,theodore-roosevelt,THRO,2014-2019,4042543,0,0.0000,0.0000,0.9125,unreliable,1,0.2474,0.0063,1.3783,unreliable,,2020-2025,0,4225773,0.0000
+Virgin Islands,virgin-islands,VIIS,2014-2019,1826738,7,3.8320,1.5406,7.8953,unreliable,16,8.7588,5.0064,14.2237,unreliable,,2020-2025,21,1926079,10.9030
+Voyageurs,voyageurs,VOYA,2014-2019,1429265,1,0.6997,0.0177,3.8983,unreliable,2,1.3993,0.1695,5.0548,unreliable,,2020-2025,1,1353748,0.7387
+White Sands,white-sands,WHSA,2014-2019,3381220,2,0.5915,0.0716,2.1367,unreliable,4,1.1830,0.3223,3.0290,unreliable,,2020-2025,2,3994053,0.5007
+Wind Cave,wind-cave,WICA,2014-2019,3668268,2,0.5452,0.0660,1.9695,unreliable,2,0.5452,0.0660,1.9695,unreliable,,2020-2025,0,3452940,0.0000
+Wrangell–St. Elias,wrangell-st-elias,WRST,2014-2019,456395,6,,,,too-few-visits,8,,,,too-few-visits,,2020-2025,3,400895,
+Yellowstone,yellowstone,YELL,2014-2019,24120183,20,0.8292,0.5065,1.2806,steady,44,1.8242,1.3255,2.4489,steady,,2020-2025,20,25965513,0.7703
+Yosemite,yosemite,YOSE,2014-2019,25830914,47,1.8195,1.3369,2.4196,steady,98,3.7939,3.0801,4.6236,steady,Fall,2020-2025,54,21520748,2.5092
+Zion,zion,ZION,2014-2019,24446782,20,0.8181,0.4997,1.2635,steady,26,1.0635,0.6947,1.5583,steady,Fall,2020-2025,12,27877861,0.4304

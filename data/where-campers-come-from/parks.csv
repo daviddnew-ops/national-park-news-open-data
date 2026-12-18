@@ -1,0 +1,246 @@
+fy,park_slug,park,bookings,campgrounds_measured,campgrounds_hidden,home_state,home_state_name,share,approx_bookings,exact,in_state_share,out_of_state_share,no_us_home_share
+2025,yosemite,Yosemite National Park,153231,13,0,CA,California,0.502,76923,yes,0.502,0.232,0.266
+2025,yosemite,Yosemite National Park,153231,13,0,WA,Washington,0.016,2439,no (at least),0.502,0.232,0.266
+2025,yosemite,Yosemite National Park,153231,13,0,CO,Colorado,0.014,2218,no (at least),0.502,0.232,0.266
+2025,yosemite,Yosemite National Park,153231,13,0,NV,Nevada,0.013,2020,no (at least),0.502,0.232,0.266
+2025,yosemite,Yosemite National Park,153231,13,0,TX,Texas,0.012,1841,no (at least),0.502,0.232,0.266
+2025,yosemite,Yosemite National Park,153231,13,0,AZ,Arizona,0.004,574,no (at least),0.502,0.232,0.266
+2025,yosemite,Yosemite National Park,153231,13,0,OR,Oregon,0.002,366,no (at least),0.502,0.232,0.266
+2025,yosemite,Yosemite National Park,153231,13,0,NY,New York,0.002,254,no (at least),0.502,0.232,0.266
+2025,yosemite,Yosemite National Park,153231,13,0,UT,Utah,0.001,176,no (at least),0.502,0.232,0.266
+2025,grand-teton,Grand Teton National Park,97366,8,1,CA,California,0.091,8872,yes,0.022,0.740,0.238
+2025,grand-teton,Grand Teton National Park,97366,8,1,CO,Colorado,0.084,8212,yes,0.022,0.740,0.238
+2025,grand-teton,Grand Teton National Park,97366,8,1,UT,Utah,0.068,6623,yes,0.022,0.740,0.238
+2025,grand-teton,Grand Teton National Park,97366,8,1,TX,Texas,0.038,3748,no (at least),0.022,0.740,0.238
+2025,grand-teton,Grand Teton National Park,97366,8,1,WA,Washington,0.027,2618,no (at least),0.022,0.740,0.238
+2025,grand-teton,Grand Teton National Park,97366,8,1,FL,Florida,0.009,856,no (at least),0.022,0.740,0.238
+2025,grand-teton,Grand Teton National Park,97366,8,1,ID,Idaho,0.001,112,no (at least),0.022,0.740,0.238
+2025,joshua-tree,Joshua Tree National Park,78806,7,2,CA,California,0.514,40532,yes,0.514,0.214,0.271
+2025,joshua-tree,Joshua Tree National Park,78806,7,2,AZ,Arizona,0.023,1799,yes,0.514,0.214,0.271
+2025,joshua-tree,Joshua Tree National Park,78806,7,2,WA,Washington,0.019,1510,yes,0.514,0.214,0.271
+2025,joshua-tree,Joshua Tree National Park,78806,7,2,CO,Colorado,0.015,1177,yes,0.514,0.214,0.271
+2025,joshua-tree,Joshua Tree National Park,78806,7,2,OR,Oregon,0.009,725,no (at least),0.514,0.214,0.271
+2025,joshua-tree,Joshua Tree National Park,78806,7,2,TX,Texas,0.005,433,no (at least),0.514,0.214,0.271
+2025,joshua-tree,Joshua Tree National Park,78806,7,2,UT,Utah,0.000,20,no (at least),0.514,0.214,0.271
+2025,great-smoky-mountains,Great Smoky Mountains National Park,64355,10,7,TN,Tennessee,0.189,12159,yes,0.221,0.545,0.235
+2025,great-smoky-mountains,Great Smoky Mountains National Park,64355,10,7,NC,North Carolina,0.101,6508,yes,0.221,0.545,0.235
+2025,great-smoky-mountains,Great Smoky Mountains National Park,64355,10,7,GA,Georgia,0.073,4667,yes,0.221,0.545,0.235
+2025,great-smoky-mountains,Great Smoky Mountains National Park,64355,10,7,FL,Florida,0.063,4085,no (at least),0.221,0.545,0.235
+2025,great-smoky-mountains,Great Smoky Mountains National Park,64355,10,7,SC,South Carolina,0.016,1001,no (at least),0.221,0.545,0.235
+2025,great-smoky-mountains,Great Smoky Mountains National Park,64355,10,7,OH,Ohio,0.011,680,no (at least),0.221,0.545,0.235
+2025,great-smoky-mountains,Great Smoky Mountains National Park,64355,10,7,AL,Alabama,0.010,637,no (at least),0.221,0.545,0.235
+2025,great-smoky-mountains,Great Smoky Mountains National Park,64355,10,7,KY,Kentucky,0.002,97,no (at least),0.221,0.545,0.235
+2025,great-smoky-mountains,Great Smoky Mountains National Park,64355,10,7,TX,Texas,0.001,91,no (at least),0.221,0.545,0.235
+2025,grand-canyon,Grand Canyon National Park,63052,3,0,CA,California,0.133,8401,yes,0.099,0.587,0.314
+2025,grand-canyon,Grand Canyon National Park,63052,3,0,AZ,Arizona,0.099,6254,yes,0.099,0.587,0.314
+2025,grand-canyon,Grand Canyon National Park,63052,3,0,CO,Colorado,0.042,2676,yes,0.099,0.587,0.314
+2025,grand-canyon,Grand Canyon National Park,63052,3,0,TX,Texas,0.039,2476,yes,0.099,0.587,0.314
+2025,grand-canyon,Grand Canyon National Park,63052,3,0,FL,Florida,0.018,1140,no (at least),0.099,0.587,0.314
+2025,grand-canyon,Grand Canyon National Park,63052,3,0,UT,Utah,0.008,519,no (at least),0.099,0.587,0.314
+2025,glacier,Glacier National Park,56275,6,2,MT,Montana,0.127,7142,yes,0.127,0.676,0.197
+2025,glacier,Glacier National Park,56275,6,2,CA,California,0.090,5040,yes,0.127,0.676,0.197
+2025,glacier,Glacier National Park,56275,6,2,WA,Washington,0.066,3730,yes,0.127,0.676,0.197
+2025,glacier,Glacier National Park,56275,6,2,CO,Colorado,0.046,2591,yes,0.127,0.676,0.197
+2025,glacier,Glacier National Park,56275,6,2,TX,Texas,0.022,1244,no (at least),0.127,0.676,0.197
+2025,glacier,Glacier National Park,56275,6,2,FL,Florida,0.012,658,no (at least),0.127,0.676,0.197
+2025,glacier,Glacier National Park,56275,6,2,MN,Minnesota,0.001,84,no (at least),0.127,0.676,0.197
+2025,olympic,Olympic National Park,44703,6,0,WA,Washington,0.320,14302,yes,0.320,0.428,0.252
+2025,olympic,Olympic National Park,44703,6,0,CA,California,0.082,3680,yes,0.320,0.428,0.252
+2025,olympic,Olympic National Park,44703,6,0,OR,Oregon,0.051,2282,yes,0.320,0.428,0.252
+2025,olympic,Olympic National Park,44703,6,0,CO,Colorado,0.029,1281,yes,0.320,0.428,0.252
+2025,olympic,Olympic National Park,44703,6,0,TX,Texas,0.024,1079,yes,0.320,0.428,0.252
+2025,zion,Zion National Park,43074,2,1,CA,California,0.216,9313,yes,0.050,0.699,0.252
+2025,zion,Zion National Park,43074,2,1,UT,Utah,0.050,2133,yes,0.050,0.699,0.252
+2025,zion,Zion National Park,43074,2,1,CO,Colorado,0.048,2076,yes,0.050,0.699,0.252
+2025,zion,Zion National Park,43074,2,1,NV,Nevada,0.037,1615,no (at least),0.050,0.699,0.252
+2025,zion,Zion National Park,43074,2,1,TX,Texas,0.033,1429,yes,0.050,0.699,0.252
+2025,zion,Zion National Park,43074,2,1,NY,New York,0.000,18,no (at least),0.050,0.699,0.252
+2025,acadia,Acadia National Park,39080,3,1,MA,Massachusetts,0.099,3867,yes,0.060,0.665,0.275
+2025,acadia,Acadia National Park,39080,3,1,NY,New York,0.060,2357,yes,0.060,0.665,0.275
+2025,acadia,Acadia National Park,39080,3,1,ME,Maine,0.060,2348,yes,0.060,0.665,0.275
+2025,acadia,Acadia National Park,39080,3,1,PA,Pennsylvania,0.043,1677,yes,0.060,0.665,0.275
+2025,acadia,Acadia National Park,39080,3,1,NJ,New Jersey,0.026,1030,no (at least),0.060,0.665,0.275
+2025,acadia,Acadia National Park,39080,3,1,FL,Florida,0.011,423,no (at least),0.060,0.665,0.275
+2025,shenandoah,Shenandoah National Park,38753,3,2,VA,Virginia,0.248,9605,yes,0.248,0.491,0.261
+2025,shenandoah,Shenandoah National Park,38753,3,2,MD,Maryland,0.093,3619,yes,0.248,0.491,0.261
+2025,shenandoah,Shenandoah National Park,38753,3,2,PA,Pennsylvania,0.047,1833,yes,0.248,0.491,0.261
+2025,shenandoah,Shenandoah National Park,38753,3,2,DC,District of Columbia,0.043,1682,yes,0.248,0.491,0.261
+2025,shenandoah,Shenandoah National Park,38753,3,2,NC,North Carolina,0.038,1476,yes,0.248,0.491,0.261
+2025,rocky-mountain,Rocky Mountain National Park,36093,4,0,CO,Colorado,0.357,12886,yes,0.357,0.483,0.160
+2025,rocky-mountain,Rocky Mountain National Park,36093,4,0,TX,Texas,0.058,2086,yes,0.357,0.483,0.160
+2025,rocky-mountain,Rocky Mountain National Park,36093,4,0,CA,California,0.047,1707,yes,0.357,0.483,0.160
+2025,rocky-mountain,Rocky Mountain National Park,36093,4,0,FL,Florida,0.024,860,yes,0.357,0.483,0.160
+2025,rocky-mountain,Rocky Mountain National Park,36093,4,0,IL,Illinois,0.018,667,no (at least),0.357,0.483,0.160
+2025,rocky-mountain,Rocky Mountain National Park,36093,4,0,MO,Missouri,0.006,200,no (at least),0.357,0.483,0.160
+2025,sequoia,Sequoia National Park,33255,4,1,CA,California,0.473,15742,yes,0.473,0.244,0.283
+2025,sequoia,Sequoia National Park,33255,4,1,TX,Texas,0.019,618,yes,0.473,0.244,0.283
+2025,sequoia,Sequoia National Park,33255,4,1,CO,Colorado,0.017,569,no (at least),0.473,0.244,0.283
+2025,sequoia,Sequoia National Park,33255,4,1,AZ,Arizona,0.017,566,yes,0.473,0.244,0.283
+2025,sequoia,Sequoia National Park,33255,4,1,WA,Washington,0.012,398,no (at least),0.473,0.244,0.283
+2025,sequoia,Sequoia National Park,33255,4,1,NV,Nevada,0.001,26,no (at least),0.473,0.244,0.283
+2025,sequoia,Sequoia National Park,33255,4,1,NY,New York,0.000,10,no (at least),0.473,0.244,0.283
+2025,big-bend,Big Bend National Park,32900,5,1,TX,Texas,0.338,11115,yes,0.338,0.349,0.313
+2025,big-bend,Big Bend National Park,32900,5,1,CO,Colorado,0.031,1033,yes,0.338,0.349,0.313
+2025,big-bend,Big Bend National Park,32900,5,1,CA,California,0.031,1026,yes,0.338,0.349,0.313
+2025,big-bend,Big Bend National Park,32900,5,1,FL,Florida,0.020,669,no (at least),0.338,0.349,0.313
+2025,big-bend,Big Bend National Park,32900,5,1,MI,Michigan,0.005,176,no (at least),0.338,0.349,0.313
+2025,big-bend,Big Bend National Park,32900,5,1,NM,New Mexico,0.004,143,no (at least),0.338,0.349,0.313
+2025,big-bend,Big Bend National Park,32900,5,1,LA,Louisiana,0.002,72,no (at least),0.338,0.349,0.313
+2025,big-bend,Big Bend National Park,32900,5,1,WA,Washington,0.002,55,no (at least),0.338,0.349,0.313
+2025,big-bend,Big Bend National Park,32900,5,1,OK,Oklahoma,0.000,6,no (at least),0.338,0.349,0.313
+2025,big-bend,Big Bend National Park,32900,5,1,AZ,Arizona,0.000,5,no (at least),0.338,0.349,0.313
+2025,kings-canyon,Kings Canyon National Park,29273,6,2,CA,California,0.510,14934,yes,0.510,0.224,0.266
+2025,kings-canyon,Kings Canyon National Park,29273,6,2,TX,Texas,0.017,492,no (at least),0.510,0.224,0.266
+2025,kings-canyon,Kings Canyon National Park,29273,6,2,AZ,Arizona,0.016,460,no (at least),0.510,0.224,0.266
+2025,kings-canyon,Kings Canyon National Park,29273,6,2,CO,Colorado,0.015,434,no (at least),0.510,0.224,0.266
+2025,kings-canyon,Kings Canyon National Park,29273,6,2,WA,Washington,0.010,288,no (at least),0.510,0.224,0.266
+2025,kings-canyon,Kings Canyon National Park,29273,6,2,NV,Nevada,0.003,94,no (at least),0.510,0.224,0.266
+2025,kings-canyon,Kings Canyon National Park,29273,6,2,FL,Florida,0.001,29,no (at least),0.510,0.224,0.266
+2025,kings-canyon,Kings Canyon National Park,29273,6,2,UT,Utah,0.000,11,no (at least),0.510,0.224,0.266
+2025,kings-canyon,Kings Canyon National Park,29273,6,2,MI,Michigan,0.000,8,no (at least),0.510,0.224,0.266
+2025,kings-canyon,Kings Canyon National Park,29273,6,2,OR,Oregon,0.000,6,no (at least),0.510,0.224,0.266
+2025,yellowstone,Yellowstone National Park,26193,5,1,CA,California,0.098,2564,yes,0.020,0.721,0.259
+2025,yellowstone,Yellowstone National Park,26193,5,1,CO,Colorado,0.068,1773,yes,0.020,0.721,0.259
+2025,yellowstone,Yellowstone National Park,26193,5,1,WA,Washington,0.047,1223,yes,0.020,0.721,0.259
+2025,yellowstone,Yellowstone National Park,26193,5,1,MT,Montana,0.037,976,no (at least),0.020,0.721,0.259
+2025,yellowstone,Yellowstone National Park,26193,5,1,TX,Texas,0.030,786,no (at least),0.020,0.721,0.259
+2025,yellowstone,Yellowstone National Park,26193,5,1,UT,Utah,0.026,670,no (at least),0.020,0.721,0.259
+2025,yellowstone,Yellowstone National Park,26193,5,1,ID,Idaho,0.002,39,no (at least),0.020,0.721,0.259
+2025,bryce-canyon,Bryce Canyon National Park,25826,2,0,CA,California,0.138,3564,yes,0.074,0.672,0.254
+2025,bryce-canyon,Bryce Canyon National Park,25826,2,0,UT,Utah,0.074,1900,yes,0.074,0.672,0.254
+2025,bryce-canyon,Bryce Canyon National Park,25826,2,0,CO,Colorado,0.051,1312,yes,0.074,0.672,0.254
+2025,bryce-canyon,Bryce Canyon National Park,25826,2,0,AZ,Arizona,0.038,992,yes,0.074,0.672,0.254
+2025,bryce-canyon,Bryce Canyon National Park,25826,2,0,TX,Texas,0.034,888,yes,0.074,0.672,0.254
+2025,lassen-volcanic,Lassen Volcanic National Park,24347,6,3,CA,California,0.525,12778,yes,0.525,0.283,0.193
+2025,lassen-volcanic,Lassen Volcanic National Park,24347,6,3,OR,Oregon,0.041,993,yes,0.525,0.283,0.193
+2025,lassen-volcanic,Lassen Volcanic National Park,24347,6,3,WA,Washington,0.033,797,yes,0.525,0.283,0.193
+2025,lassen-volcanic,Lassen Volcanic National Park,24347,6,3,NV,Nevada,0.031,763,yes,0.525,0.283,0.193
+2025,lassen-volcanic,Lassen Volcanic National Park,24347,6,3,CO,Colorado,0.009,218,no (at least),0.525,0.283,0.193
+2025,lassen-volcanic,Lassen Volcanic National Park,24347,6,3,TX,Texas,0.007,164,no (at least),0.525,0.283,0.193
+2025,pinnacles,Pinnacles National Park,20648,1,0,CA,California,0.636,13132,yes,0.636,0.161,0.203
+2025,pinnacles,Pinnacles National Park,20648,1,0,WA,Washington,0.018,372,yes,0.636,0.161,0.203
+2025,pinnacles,Pinnacles National Park,20648,1,0,OR,Oregon,0.014,289,yes,0.636,0.161,0.203
+2025,pinnacles,Pinnacles National Park,20648,1,0,TX,Texas,0.010,206,yes,0.636,0.161,0.203
+2025,pinnacles,Pinnacles National Park,20648,1,0,CO,Colorado,0.009,186,yes,0.636,0.161,0.203
+2025,north-cascades,North Cascades National Park,16518,5,4,WA,Washington,0.350,5789,yes,0.350,0.462,0.188
+2025,north-cascades,North Cascades National Park,16518,5,4,CA,California,0.081,1342,yes,0.350,0.462,0.188
+2025,north-cascades,North Cascades National Park,16518,5,4,OR,Oregon,0.063,1042,yes,0.350,0.462,0.188
+2025,north-cascades,North Cascades National Park,16518,5,4,TX,Texas,0.028,470,no (at least),0.350,0.462,0.188
+2025,north-cascades,North Cascades National Park,16518,5,4,CO,Colorado,0.024,401,yes,0.350,0.462,0.188
+2025,north-cascades,North Cascades National Park,16518,5,4,MI,Michigan,0.000,7,no (at least),0.350,0.462,0.188
+2025,death-valley,Death Valley National Park,15404,2,0,CA,California,0.457,7032,yes,0.457,0.363,0.180
+2025,death-valley,Death Valley National Park,15404,2,0,NV,Nevada,0.048,736,yes,0.457,0.363,0.180
+2025,death-valley,Death Valley National Park,15404,2,0,WA,Washington,0.030,470,yes,0.457,0.363,0.180
+2025,death-valley,Death Valley National Park,15404,2,0,AZ,Arizona,0.029,441,yes,0.457,0.363,0.180
+2025,death-valley,Death Valley National Park,15404,2,0,OR,Oregon,0.026,404,yes,0.457,0.363,0.180
+2025,mammoth-cave,Mammoth Cave National Park,15199,4,0,KY,Kentucky,0.100,1517,yes,0.100,0.683,0.217
+2025,mammoth-cave,Mammoth Cave National Park,15199,4,0,OH,Ohio,0.066,996,yes,0.100,0.683,0.217
+2025,mammoth-cave,Mammoth Cave National Park,15199,4,0,TN,Tennessee,0.065,984,yes,0.100,0.683,0.217
+2025,mammoth-cave,Mammoth Cave National Park,15199,4,0,IN,Indiana,0.047,707,yes,0.100,0.683,0.217
+2025,mammoth-cave,Mammoth Cave National Park,15199,4,0,MI,Michigan,0.036,546,no (at least),0.100,0.683,0.217
+2025,mammoth-cave,Mammoth Cave National Park,15199,4,0,IL,Illinois,0.006,89,no (at least),0.100,0.683,0.217
+2025,mammoth-cave,Mammoth Cave National Park,15199,4,0,FL,Florida,0.002,31,no (at least),0.100,0.683,0.217
+2025,great-sand-dunes,Great Sand Dunes National Park & Preserve,15164,1,0,CO,Colorado,0.421,6384,yes,0.421,0.379,0.200
+2025,great-sand-dunes,Great Sand Dunes National Park & Preserve,15164,1,0,TX,Texas,0.043,652,yes,0.421,0.379,0.200
+2025,great-sand-dunes,Great Sand Dunes National Park & Preserve,15164,1,0,CA,California,0.033,500,yes,0.421,0.379,0.200
+2025,great-sand-dunes,Great Sand Dunes National Park & Preserve,15164,1,0,NM,New Mexico,0.021,318,yes,0.421,0.379,0.200
+2025,great-sand-dunes,Great Sand Dunes National Park & Preserve,15164,1,0,FL,Florida,0.019,288,yes,0.421,0.379,0.200
+2025,capitol-reef,Capitol Reef National Park,14760,1,1,UT,Utah,0.126,1860,yes,0.126,0.692,0.182
+2025,capitol-reef,Capitol Reef National Park,14760,1,1,CA,California,0.116,1712,yes,0.126,0.692,0.182
+2025,capitol-reef,Capitol Reef National Park,14760,1,1,CO,Colorado,0.094,1387,yes,0.126,0.692,0.182
+2025,capitol-reef,Capitol Reef National Park,14760,1,1,WA,Washington,0.039,576,yes,0.126,0.692,0.182
+2025,capitol-reef,Capitol Reef National Park,14760,1,1,TX,Texas,0.036,531,yes,0.126,0.692,0.182
+2025,crater-lake,Crater Lake National Park,13509,1,0,CA,California,0.187,2526,yes,0.162,0.558,0.280
+2025,crater-lake,Crater Lake National Park,13509,1,0,OR,Oregon,0.162,2188,yes,0.162,0.558,0.280
+2025,crater-lake,Crater Lake National Park,13509,1,0,WA,Washington,0.103,1391,yes,0.162,0.558,0.280
+2025,crater-lake,Crater Lake National Park,13509,1,0,CO,Colorado,0.023,311,yes,0.162,0.558,0.280
+2025,crater-lake,Crater Lake National Park,13509,1,0,TX,Texas,0.021,284,yes,0.162,0.558,0.280
+2025,channel-islands,Channel Islands National Park,11792,4,2,CA,California,0.591,6973,yes,0.591,0.184,0.225
+2025,channel-islands,Channel Islands National Park,11792,4,2,AZ,Arizona,0.020,235,yes,0.591,0.184,0.225
+2025,channel-islands,Channel Islands National Park,11792,4,2,WA,Washington,0.015,176,yes,0.591,0.184,0.225
+2025,channel-islands,Channel Islands National Park,11792,4,2,CO,Colorado,0.015,175,no (at least),0.591,0.184,0.225
+2025,channel-islands,Channel Islands National Park,11792,4,2,TX,Texas,0.009,107,no (at least),0.591,0.184,0.225
+2025,channel-islands,Channel Islands National Park,11792,4,2,UT,Utah,0.002,18,no (at least),0.591,0.184,0.225
+2025,channel-islands,Channel Islands National Park,11792,4,2,OR,Oregon,0.001,13,no (at least),0.591,0.184,0.225
+2025,badlands,Badlands National Park,10984,1,0,MN,Minnesota,0.058,637,yes,0.012,0.760,0.228
+2025,badlands,Badlands National Park,10984,1,0,CA,California,0.050,549,yes,0.012,0.760,0.228
+2025,badlands,Badlands National Park,10984,1,0,WI,Wisconsin,0.048,527,yes,0.012,0.760,0.228
+2025,badlands,Badlands National Park,10984,1,0,CO,Colorado,0.042,461,yes,0.012,0.760,0.228
+2025,badlands,Badlands National Park,10984,1,0,FL,Florida,0.038,417,yes,0.012,0.760,0.228
+2025,indiana-dunes,Indiana Dunes National Park,9491,2,1,IL,Illinois,0.143,1356,yes,0.103,0.613,0.284
+2025,indiana-dunes,Indiana Dunes National Park,9491,2,1,IN,Indiana,0.103,974,yes,0.103,0.613,0.284
+2025,indiana-dunes,Indiana Dunes National Park,9491,2,1,OH,Ohio,0.045,431,yes,0.103,0.613,0.284
+2025,indiana-dunes,Indiana Dunes National Park,9491,2,1,MI,Michigan,0.038,360,yes,0.103,0.613,0.284
+2025,indiana-dunes,Indiana Dunes National Park,9491,2,1,WI,Wisconsin,0.033,311,yes,0.103,0.613,0.284
+2025,mount-rainier,Mount Rainier National Park,9386,1,4,WA,Washington,0.238,2234,yes,0.238,0.490,0.272
+2025,mount-rainier,Mount Rainier National Park,9386,1,4,CA,California,0.099,929,yes,0.238,0.490,0.272
+2025,mount-rainier,Mount Rainier National Park,9386,1,4,OR,Oregon,0.081,760,yes,0.238,0.490,0.272
+2025,mount-rainier,Mount Rainier National Park,9386,1,4,TX,Texas,0.023,216,yes,0.238,0.490,0.272
+2025,mount-rainier,Mount Rainier National Park,9386,1,4,CO,Colorado,0.022,206,yes,0.238,0.490,0.272
+2025,arches,Arches National Park,9148,1,0,CO,Colorado,0.126,1153,yes,0.076,0.732,0.192
+2025,arches,Arches National Park,9148,1,0,CA,California,0.111,1015,yes,0.076,0.732,0.192
+2025,arches,Arches National Park,9148,1,0,UT,Utah,0.076,695,yes,0.076,0.732,0.192
+2025,arches,Arches National Park,9148,1,0,TX,Texas,0.036,329,yes,0.076,0.732,0.192
+2025,arches,Arches National Park,9148,1,0,WA,Washington,0.033,302,yes,0.076,0.732,0.192
+2025,great-basin,Great Basin National Park,9132,4,1,CA,California,0.191,1746,yes,0.113,0.763,0.123
+2025,great-basin,Great Basin National Park,9132,4,1,UT,Utah,0.156,1423,yes,0.113,0.763,0.123
+2025,great-basin,Great Basin National Park,9132,4,1,NV,Nevada,0.113,1036,yes,0.113,0.763,0.123
+2025,great-basin,Great Basin National Park,9132,4,1,CO,Colorado,0.065,597,yes,0.113,0.763,0.123
+2025,great-basin,Great Basin National Park,9132,4,1,AZ,Arizona,0.027,244,no (at least),0.113,0.763,0.123
+2025,great-basin,Great Basin National Park,9132,4,1,OR,Oregon,0.012,107,no (at least),0.113,0.763,0.123
+2025,guadalupe-mountains,Guadalupe Mountains National Park,8952,2,0,TX,Texas,0.368,3297,yes,0.368,0.458,0.174
+2025,guadalupe-mountains,Guadalupe Mountains National Park,8952,2,0,CA,California,0.050,452,yes,0.368,0.458,0.174
+2025,guadalupe-mountains,Guadalupe Mountains National Park,8952,2,0,CO,Colorado,0.040,360,yes,0.368,0.458,0.174
+2025,guadalupe-mountains,Guadalupe Mountains National Park,8952,2,0,FL,Florida,0.028,252,yes,0.368,0.458,0.174
+2025,guadalupe-mountains,Guadalupe Mountains National Park,8952,2,0,NM,New Mexico,0.025,226,yes,0.368,0.458,0.174
+2025,hot-springs,Hot Springs National Park,8117,1,0,TX,Texas,0.161,1307,yes,0.077,0.721,0.202
+2025,hot-springs,Hot Springs National Park,8117,1,0,AR,Arkansas,0.077,625,yes,0.077,0.721,0.202
+2025,hot-springs,Hot Springs National Park,8117,1,0,FL,Florida,0.058,471,yes,0.077,0.721,0.202
+2025,hot-springs,Hot Springs National Park,8117,1,0,LA,Louisiana,0.034,276,yes,0.077,0.721,0.202
+2025,hot-springs,Hot Springs National Park,8117,1,0,TN,Tennessee,0.033,268,yes,0.077,0.721,0.202
+2025,black-canyon-of-the-gunnison,Black Canyon of the Gunnison National Park,6774,1,0,CO,Colorado,0.289,1958,yes,0.289,0.586,0.125
+2025,black-canyon-of-the-gunnison,Black Canyon of the Gunnison National Park,6774,1,0,CA,California,0.067,454,yes,0.289,0.586,0.125
+2025,black-canyon-of-the-gunnison,Black Canyon of the Gunnison National Park,6774,1,0,TX,Texas,0.054,366,yes,0.289,0.586,0.125
+2025,black-canyon-of-the-gunnison,Black Canyon of the Gunnison National Park,6774,1,0,FL,Florida,0.034,230,yes,0.289,0.586,0.125
+2025,black-canyon-of-the-gunnison,Black Canyon of the Gunnison National Park,6774,1,0,AZ,Arizona,0.026,176,yes,0.289,0.586,0.125
+2025,haleakala,Haleakalā National Park,6542,2,0,HI,Hawaii,0.232,1517,yes,0.232,0.348,0.420
+2025,haleakala,Haleakalā National Park,6542,2,0,CA,California,0.081,533,yes,0.232,0.348,0.420
+2025,haleakala,Haleakalā National Park,6542,2,0,WA,Washington,0.026,170,yes,0.232,0.348,0.420
+2025,haleakala,Haleakalā National Park,6542,2,0,CO,Colorado,0.023,148,yes,0.232,0.348,0.420
+2025,haleakala,Haleakalā National Park,6542,2,0,OR,Oregon,0.011,72,no (at least),0.232,0.348,0.420
+2025,haleakala,Haleakalā National Park,6542,2,0,TX,Texas,0.008,53,no (at least),0.232,0.348,0.420
+2025,wind-cave,Wind Cave National Park,5636,1,0,CO,Colorado,0.102,575,yes,0.031,0.810,0.159
+2025,wind-cave,Wind Cave National Park,5636,1,0,CA,California,0.064,361,yes,0.031,0.810,0.159
+2025,wind-cave,Wind Cave National Park,5636,1,0,MN,Minnesota,0.058,327,yes,0.031,0.810,0.159
+2025,wind-cave,Wind Cave National Park,5636,1,0,WI,Wisconsin,0.047,265,yes,0.031,0.810,0.159
+2025,wind-cave,Wind Cave National Park,5636,1,0,TX,Texas,0.039,220,yes,0.031,0.810,0.159
+2025,chiricahua,Chiricahua National Park,4669,1,0,AZ,Arizona,0.369,1723,yes,0.369,0.468,0.163
+2025,chiricahua,Chiricahua National Park,4669,1,0,CA,California,0.075,350,yes,0.369,0.468,0.163
+2025,chiricahua,Chiricahua National Park,4669,1,0,CO,Colorado,0.052,243,yes,0.369,0.468,0.163
+2025,chiricahua,Chiricahua National Park,4669,1,0,NM,New Mexico,0.044,205,yes,0.369,0.468,0.163
+2025,chiricahua,Chiricahua National Park,4669,1,0,TX,Texas,0.038,177,yes,0.369,0.468,0.163
+2025,theodore-roosevelt,Theodore Roosevelt National Park,3612,1,0,MN,Minnesota,0.106,383,yes,0.022,0.846,0.132
+2025,theodore-roosevelt,Theodore Roosevelt National Park,3612,1,0,WI,Wisconsin,0.063,228,yes,0.022,0.846,0.132
+2025,theodore-roosevelt,Theodore Roosevelt National Park,3612,1,0,CA,California,0.061,220,yes,0.022,0.846,0.132
+2025,theodore-roosevelt,Theodore Roosevelt National Park,3612,1,0,CO,Colorado,0.044,159,yes,0.022,0.846,0.132
+2025,theodore-roosevelt,Theodore Roosevelt National Park,3612,1,0,WA,Washington,0.038,137,yes,0.022,0.846,0.132
+2025,canyonlands,Canyonlands National Park,2414,1,1,CO,Colorado,0.184,444,yes,0.076,0.784,0.140
+2025,canyonlands,Canyonlands National Park,2414,1,1,CA,California,0.112,270,yes,0.076,0.784,0.140
+2025,canyonlands,Canyonlands National Park,2414,1,1,UT,Utah,0.076,183,yes,0.076,0.784,0.140
+2025,canyonlands,Canyonlands National Park,2414,1,1,TX,Texas,0.036,87,yes,0.076,0.784,0.140
+2025,canyonlands,Canyonlands National Park,2414,1,1,WA,Washington,0.035,84,yes,0.076,0.784,0.140
+2025,congaree,Congaree National Park,1834,1,2,SC,South Carolina,0.123,226,yes,0.123,0.592,0.285
+2025,congaree,Congaree National Park,1834,1,2,NC,North Carolina,0.118,216,yes,0.123,0.592,0.285
+2025,congaree,Congaree National Park,1834,1,2,FL,Florida,0.061,112,yes,0.123,0.592,0.285
+2025,congaree,Congaree National Park,1834,1,2,GA,Georgia,0.051,94,yes,0.123,0.592,0.285
+2025,congaree,Congaree National Park,1834,1,2,VA,Virginia,0.044,81,yes,0.123,0.592,0.285
+2025,virgin-islands,Virgin Islands National Park,1090,1,0,TX,Texas,0.065,71,yes,,,0.642
+2025,virgin-islands,Virgin Islands National Park,1090,1,0,CA,California,0.031,34,yes,,,0.642
+2025,virgin-islands,Virgin Islands National Park,1090,1,0,FL,Florida,0.030,33,yes,,,0.642
+2025,virgin-islands,Virgin Islands National Park,1090,1,0,CO,Colorado,0.029,32,yes,,,0.642
+2025,virgin-islands,Virgin Islands National Park,1090,1,0,NC,North Carolina,0.024,26,yes,,,0.642
+2025,biscayne,Biscayne National Park,628,1,1,NC,North Carolina,0.032,20,yes,0.019,0.049,0.932
+2025,biscayne,Biscayne National Park,628,1,1,FL,Florida,0.019,12,yes,0.019,0.049,0.932
+2025,biscayne,Biscayne National Park,628,1,1,WI,Wisconsin,0.010,6,yes,0.019,0.049,0.932
+2025,biscayne,Biscayne National Park,628,1,1,UT,Utah,0.002,1,yes,0.019,0.049,0.932
+2025,biscayne,Biscayne National Park,628,1,1,VA,Virginia,0.002,1,yes,0.019,0.049,0.932

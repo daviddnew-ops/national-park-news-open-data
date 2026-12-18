@@ -1,0 +1,32 @@
+rank,park,campground,recreation_gov_id,page,release_mornings,followed_mornings,mismatched_followups,sold_out_same_day,sold_out_rate,median_minutes_to_sell_out,fastest_minutes_to_sell_out,median_site_nights_released,median_open_at_first_reading,median_net_decline_at_peak_check,median_net_decline_at_last_check,first_morning,last_morning
+1,Great Smoky Mountains,Elkmont,232487,https://thenationalparknews.com/parks/great-smoky-mountains/camping/elkmont/,20,20,0,15,0.75,170,170,152,24,1,1,2026-11-28,2026-12-17
+2,Canyonlands,The Needles,251535,https://thenationalparknews.com/parks/canyonlands/camping/the-needles/,27,27,0,18,0.667,230,170,11,4,0.813,1,2026-11-19,2026-12-17
+3,Arches,Devils Garden,234059,https://thenationalparknews.com/parks/arches/camping/devils-garden/,31,28,0,17,0.607,290,170,51,16,0.8,0.925,2026-11-15,2026-12-17
+4,Grand Teton,Colter Bay RV Park,258831,https://thenationalparknews.com/parks/grand-teton/camping/colter-bay-rv-park/,29,29,0,14,0.483,,170,108,21,0.828,0.714,2026-11-19,2026-12-17
+5,Capitol Reef,Fruita,272245,https://thenationalparknews.com/parks/capitol-reef/camping/fruita/,29,29,0,10,0.345,,170,64,32,0.409,0.436,2026-11-19,2026-12-17
+6,Grand Teton,Jenny Lake,247664,https://thenationalparknews.com/parks/grand-teton/camping/jenny-lake/,29,29,0,7,0.241,,170,49,18,0.283,0.435,2026-11-19,2026-12-17
+7,Grand Teton,Signal Mountain,247663,https://thenationalparknews.com/parks/grand-teton/camping/signal-mountain/,29,29,0,3,0.103,,290,78,51,0.164,0.229,2026-11-19,2026-12-17
+8,Zion,Watchman,232445,https://thenationalparknews.com/parks/zion/camping/watchman/,33,30,0,1,0.033,,470,184,71,0.319,0.382,2026-11-15,2026-12-17
+9,Bryce Canyon,North,234058,https://thenationalparknews.com/parks/bryce-canyon/camping/north/,29,29,0,0,0,,,96,58,0.151,0.207,2026-11-19,2026-12-17
+10,Big Bend,Cottonwood,234078,https://thenationalparknews.com/parks/big-bend/camping/cottonwood/,16,16,0,0,0,,,29,25,0.089,0.116,2026-11-19,2026-12-04
+11,Theodore Roosevelt,Cottonwood,251160,https://thenationalparknews.com/parks/theodore-roosevelt/camping/cottonwood/,7,7,0,0,0,,,70,59,0.034,0.054,2026-11-28,2026-12-04
+12,Grand Teton,Headwaters,258832,https://thenationalparknews.com/parks/grand-teton/camping/headwaters/,33,30,0,0,0,,,75,65,0.031,0.052,2026-11-15,2026-12-17
+13,Sequoia,Potwisha,249979,https://thenationalparknews.com/parks/sequoia/camping/potwisha/,33,30,0,0,0,,,37,34,0.028,0.029,2026-11-15,2026-12-17
+14,Grand Canyon,Mather,232490,https://thenationalparknews.com/parks/grand-canyon/camping/mather/,33,30,0,0,0,,,288,260,0.028,0.044,2026-11-15,2026-12-17
+15,Great Smoky Mountains,Cades Cove,232488,https://thenationalparknews.com/parks/great-smoky-mountains/camping/cades-cove/,33,30,0,0,0,,,160,90,0.026,0.059,2026-11-15,2026-12-17
+16,Grand Canyon,Desert View,258825,https://thenationalparknews.com/parks/grand-canyon/camping/desert-view/,33,30,0,0,0,,,49,46,0.02,0.022,2026-11-15,2026-12-17
+17,Grand Teton,Lizard Creek,247785,https://thenationalparknews.com/parks/grand-teton/camping/lizard-creek/,7,7,0,0,0,,,59,55,0.019,0.038,2026-12-11,2026-12-17
+18,Indiana Dunes,Dunewood,258887,https://thenationalparknews.com/parks/indiana-dunes/camping/dunewood/,7,7,0,0,0,,,63,63,0.016,0.016,2026-11-28,2026-12-04
+19,Great Smoky Mountains,Smokemont,232486,https://thenationalparknews.com/parks/great-smoky-mountains/camping/smokemont/,29,29,0,0,0,,,137,110,0.016,0.018,2026-11-19,2026-12-17
+20,Joshua Tree,Jumbo Rocks,272300,https://thenationalparknews.com/parks/joshua-tree/camping/jumbo-rocks/,33,30,0,0,0,,,119,116,0.013,0.022,2026-11-15,2026-12-17
+21,Pinnacles,Pinnacles,234015,https://thenationalparknews.com/parks/pinnacles/camping/pinnacles/,7,7,0,0,0,,,133,124,0.008,0.04,2026-11-28,2026-12-04
+22,Great Smoky Mountains,Balsam Mountain,273848,https://thenationalparknews.com/parks/great-smoky-mountains/camping/balsam-mountain/,20,20,0,0,0,,,42,41,0,0,2026-11-28,2026-12-17
+23,Joshua Tree,Black Rock,232473,https://thenationalparknews.com/parks/joshua-tree/camping/black-rock/,33,30,0,0,0,,,94,94,0,0,2026-11-15,2026-12-17
+24,Lassen Volcanic,Butte Lake,234156,https://thenationalparknews.com/parks/lassen-volcanic/camping/butte-lake/,7,7,0,0,0,,,77,77,0,0,2026-11-28,2026-12-04
+25,Great Smoky Mountains,Cosby,232479,https://thenationalparknews.com/parks/great-smoky-mountains/camping/cosby/,20,20,0,0,0,,,62,60,0,0,2026-11-28,2026-12-17
+26,Joshua Tree,Cottonwood,272299,https://thenationalparknews.com/parks/joshua-tree/camping/cottonwood/,29,29,0,0,0,,,59,59,0,0,2026-11-19,2026-12-17
+27,Great Smoky Mountains,Deep Creek,10041304,https://thenationalparknews.com/parks/great-smoky-mountains/camping/deep-creek/,20,20,0,0,0,,,90,86,0,0,2026-11-28,2026-12-17
+28,Joshua Tree,Indian Cove,232472,https://thenationalparknews.com/parks/joshua-tree/camping/indian-cove/,33,30,0,0,0,,,97,97,0,0,2026-11-15,2026-12-17
+29,Great Smoky Mountains,Look Rock,10207636,https://thenationalparknews.com/parks/great-smoky-mountains/camping/look-rock/,20,20,0,0,0,,,65,59,0,0,2026-11-28,2026-12-17
+30,Joshua Tree,Ryan,10056207,https://thenationalparknews.com/parks/joshua-tree/camping/ryan/,29,29,0,0,0,,,30,30,0,0,2026-11-19,2026-12-17
+,Bryce Canyon,Sunset,234079,https://thenationalparknews.com/parks/bryce-canyon/camping/sunset/,3,2,1,0,0,,,97,91,0.055,0.039,2026-12-15,2026-12-17
