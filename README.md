@@ -85,11 +85,18 @@ Please credit The National Park News and link to the study page for the file you
 
 > The National Park News, "National park road opening dates." https://thenationalparknews.com/road-opening-dates/ (CC BY 4.0).
 
-For the whole package, use `CITATION.cff` (GitHub shows a "Cite this repository" button for it). Once the package has a DOI from Zenodo, cite the DOI as well.
+For the whole package, cite the DOI, which always points to every release:
+
+> The National Park News. (2026). The National Park News open data [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25366315
+
+`CITATION.cff` has the same details (GitHub shows a "Cite this repository" button for it).
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25366315.svg)](https://doi.org/10.5281/zenodo.25366315)
 
 ## Links
 
 - This package on GitHub: <https://github.com/daviddnew-ops/national-park-news-open-data>
+- Archived on Zenodo (DOI): <https://doi.org/10.5281/zenodo.25366315>
 - All datasets, with row counts and date ranges: <https://thenationalparknews.com/data/>
 - Press room, newest studies first: <https://thenationalparknews.com/press/>
 - Corrections: <https://thenationalparknews.com/corrections/>

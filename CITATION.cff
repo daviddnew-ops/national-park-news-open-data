@@ -9,6 +9,11 @@ authors:
 version: "2026.12.18"
 date-released: "2026-12-18"
 license: CC-BY-4.0
+doi: 10.5281/zenodo.25366315
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25366315
+    description: "Concept DOI: every release of the package (Zenodo)"
 url: "https://thenationalparknews.com/data/"
 keywords:
   - national parks
