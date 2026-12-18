@@ -89,6 +89,7 @@ For the whole package, use `CITATION.cff` (GitHub shows a "Cite this repository"
 
 ## Links
 
+- This package on GitHub: <https://github.com/daviddnew-ops/national-park-news-open-data>
 - All datasets, with row counts and date ranges: <https://thenationalparknews.com/data/>
 - Press room, newest studies first: <https://thenationalparknews.com/press/>
 - Corrections: <https://thenationalparknews.com/corrections/>
